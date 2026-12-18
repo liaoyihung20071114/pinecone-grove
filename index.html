@@ -305,7 +305,8 @@ dialog{color:var(--ink)}
     if(conflicts(n,regions,fixed).length)throw Error('已知松鼠互相衝突，請檢查行列、色塊及相鄰格。');
   }
   function excluded(n,regions,cats){const out=new Set();for(const j of cats)for(let i=0;i<n*n;i++)if(i!==j&&(Math.floor(i/n)===Math.floor(j/n)||i%n===j%n||regions[i]===regions[j]||(Math.abs(Math.floor(i/n)-Math.floor(j/n))<=1&&Math.abs(i%n-j%n)<=1)))out.add(i);cats.forEach(i=>out.delete(i));return out;}
-  function solve(p,options={}){
+  // 純 JavaScript 版求解器：只在瀏覽器不支援 WebAssembly 時備用，演算法與 c/solver.c 相同。
+  function solveJS(p,options={}){
     validate(p);const {n,regions,fixed=[],blocked=[]}=p,start=Date.now(),limit=options.limit||50,maxNodes=options.maxNodes||2000000,timeout=options.timeout||5000;
     // 優化：用型別陣列取代 Set；每一層除了「挑候選最少的行」之外，
     // 也檢查是否有尚未使用的列已經沒有候選格；顏色數等於棋盤大小時（每色恰好一隻），也檢查尚未使用的顏色。
@@ -347,7 +348,30 @@ dialog{color:var(--ink)}
     for(let r=0;r<n;r++)if(free.filter(i=>Math.floor(i/n)===r).length===1)hints.push('先看第 '+(r+1)+' 行：依照同列、同色及相鄰規則排除位置，再數一數剩下的可能。');
     return hints.length?hints:['從可用格較少的色塊開始，比較每種放法是否讓其他行、列或色塊無處可放。手動叉號只是筆記，必要時可以擦除重新檢查。'];
   }
-  const api={validate,conflicts,excluded,solve,reasoningHints};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.CatEngine=api;
+  // C 求解器（c/solver.c）編譯成的 WebAssembly，由 tools/embed_wasm.py 自動填入。
+  const WASM=/*WASM-BEGIN*/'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'/*WASM-END*/;
+  let wasm=null;const clock=typeof performance!=='undefined'?()=>performance.now():()=>Date.now();
+  function loadWasm(){
+    if(wasm!==null)return wasm;
+    try{
+      const bin=typeof atob==='function'?Uint8Array.from(atob(WASM),c=>c.charCodeAt(0)):Buffer.from(WASM,'base64');
+      const x=new WebAssembly.Instance(new WebAssembly.Module(bin),{env:{now_ms:clock}}).exports,view=(g,T,len)=>new T(x.memory.buffer,g.value,len);
+      wasm={solve:x.solve,regions:view(x.in_regions,Int32Array,144),fixed:view(x.in_fixed,Int32Array,144),blocked:view(x.in_blocked,Int32Array,144),solutions:()=>new Int32Array(x.memory.buffer,x.out_solutions.value),trace:view(x.out_trace,Int32Array,36),info:view(x.out_info,Float64Array,4)};
+    }catch(error){wasm=false;}
+    return wasm;
+  }
+  const STOP=[null,'limit','nodes','timeout'];
+  function solve(p,options={}){
+    const w=loadWasm();if(!w)return solveJS(p,options);
+    validate(p);const {n,regions,fixed=[],blocked=[]}=p;
+    w.regions.set(regions);w.fixed.set(fixed);w.blocked.set(blocked);
+    const stop=STOP[w.solve(n,fixed.length,blocked.length,options.limit||50,options.maxNodes||2000000,options.timeout||5000)];
+    const [count,nodes,steps,elapsed]=w.info,all=w.solutions(),solutions=[],trace=[];
+    for(let s=0;s<count;s++)solutions.push(Array.from(all.subarray(s*n,s*n+n)));
+    for(let k=0;k<steps;k++)trace.push({row:w.trace[k*3],col:w.trace[k*3+1],candidates:w.trace[k*3+2]});
+    return {solutions,complete:!stop,stopReason:stop,nodes,elapsed:Math.round(elapsed),trace};
+  }
+  const api={validate,conflicts,excluded,solve,solveJS,reasoningHints,usingWasm:()=>!!loadWasm()};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.CatEngine=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
 
 
@@ -375,7 +399,8 @@ window.Icon=(name,extra='')=>{
     if(conflicts(n,regions,fixed).length)throw Error('已知松鼠互相衝突，請檢查行列、色塊及相鄰格。');
   }
   function excluded(n,regions,cats){const out=new Set();for(const j of cats)for(let i=0;i<n*n;i++)if(i!==j&&(Math.floor(i/n)===Math.floor(j/n)||i%n===j%n||regions[i]===regions[j]||(Math.abs(Math.floor(i/n)-Math.floor(j/n))<=1&&Math.abs(i%n-j%n)<=1)))out.add(i);cats.forEach(i=>out.delete(i));return out;}
-  function solve(p,options={}){
+  // 純 JavaScript 版求解器：只在瀏覽器不支援 WebAssembly 時備用，演算法與 c/solver.c 相同。
+  function solveJS(p,options={}){
     validate(p);const {n,regions,fixed=[],blocked=[]}=p,start=Date.now(),limit=options.limit||50,maxNodes=options.maxNodes||2000000,timeout=options.timeout||5000;
     // 優化：用型別陣列取代 Set；每一層除了「挑候選最少的行」之外，
     // 也檢查是否有尚未使用的列已經沒有候選格；顏色數等於棋盤大小時（每色恰好一隻），也檢查尚未使用的顏色。
@@ -417,7 +442,30 @@ window.Icon=(name,extra='')=>{
     for(let r=0;r<n;r++)if(free.filter(i=>Math.floor(i/n)===r).length===1)hints.push('先看第 '+(r+1)+' 行：依照同列、同色及相鄰規則排除位置，再數一數剩下的可能。');
     return hints.length?hints:['從可用格較少的色塊開始，比較每種放法是否讓其他行、列或色塊無處可放。手動叉號只是筆記，必要時可以擦除重新檢查。'];
   }
-  const api={validate,conflicts,excluded,solve,reasoningHints};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.CatEngine=api;
+  // C 求解器（c/solver.c）編譯成的 WebAssembly，由 tools/embed_wasm.py 自動填入。
+  const WASM=/*WASM-BEGIN*/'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'/*WASM-END*/;
+  let wasm=null;const clock=typeof performance!=='undefined'?()=>performance.now():()=>Date.now();
+  function loadWasm(){
+    if(wasm!==null)return wasm;
+    try{
+      const bin=typeof atob==='function'?Uint8Array.from(atob(WASM),c=>c.charCodeAt(0)):Buffer.from(WASM,'base64');
+      const x=new WebAssembly.Instance(new WebAssembly.Module(bin),{env:{now_ms:clock}}).exports,view=(g,T,len)=>new T(x.memory.buffer,g.value,len);
+      wasm={solve:x.solve,regions:view(x.in_regions,Int32Array,144),fixed:view(x.in_fixed,Int32Array,144),blocked:view(x.in_blocked,Int32Array,144),solutions:()=>new Int32Array(x.memory.buffer,x.out_solutions.value),trace:view(x.out_trace,Int32Array,36),info:view(x.out_info,Float64Array,4)};
+    }catch(error){wasm=false;}
+    return wasm;
+  }
+  const STOP=[null,'limit','nodes','timeout'];
+  function solve(p,options={}){
+    const w=loadWasm();if(!w)return solveJS(p,options);
+    validate(p);const {n,regions,fixed=[],blocked=[]}=p;
+    w.regions.set(regions);w.fixed.set(fixed);w.blocked.set(blocked);
+    const stop=STOP[w.solve(n,fixed.length,blocked.length,options.limit||50,options.maxNodes||2000000,options.timeout||5000)];
+    const [count,nodes,steps,elapsed]=w.info,all=w.solutions(),solutions=[],trace=[];
+    for(let s=0;s<count;s++)solutions.push(Array.from(all.subarray(s*n,s*n+n)));
+    for(let k=0;k<steps;k++)trace.push({row:w.trace[k*3],col:w.trace[k*3+1],candidates:w.trace[k*3+2]});
+    return {solutions,complete:!stop,stopReason:stop,nodes,elapsed:Math.round(elapsed),trace};
+  }
+  const api={validate,conflicts,excluded,solve,solveJS,reasoningHints,usingWasm:()=>!!loadWasm()};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.CatEngine=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
 
 </script>

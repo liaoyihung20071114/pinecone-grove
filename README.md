@@ -14,10 +14,24 @@
 4. 電腦版棋盤依視窗高度縮放，棋盤和工具列能同時看到。
 5. 放貓小動畫、放錯時格子輕晃（系統開啟「減少動態效果」時不播放）。
 
+## 程式語言分工
+| 語言 | 負責 | 檔案 |
+|---|---|---|
+| C | 求解演算法（回溯 + MRV + 位元遮罩剪枝） | `c/solver.c` |
+| WebAssembly | 由 `c/solver.c` 編譯，網頁實際呼叫的求解器（約 2KB） | 內嵌於 `src/engine.js` |
+| Python | 關卡產生器、難度分級、自動化測試；透過 ctypes 呼叫同一份 C 程式 | `tools/*.py`、`tests/*.py` |
+| HTML／CSS／JavaScript | 畫面、操作手勢、截圖辨識、提示 | `src/` |
+
+- 同一份 `c/solver.c` 編兩次：`clang --target=wasm32` → WebAssembly 給網頁；`gcc -shared` → `build/libsolver.so` 給 Python。
+- `src/engine.js` 的 `solve()` 會呼叫 WebAssembly；瀏覽器不支援時自動改用相同演算法的 JavaScript 備用版（`solveJS`）。
+
 ## 修改與打包
-- 原始碼在 `src/`；`style.css` 是重新設計的樣式，程式沿用原版並小幅修改。
-- 打包：`node build.mjs` → 產生 `dist/index.html` 與根目錄的 `index.html`（GitHub Pages 使用）。
-- 測試：`node tests/test-logic.cjs`、`node tests/test-app.cjs`、`node tests/test-engine.cjs`、`node tests/e2e.cjs`（需要 Playwright）。
+需要 clang（含 wasm32 目標）、gcc、Python 3、Node.js。
+- 編譯 C：`make wasm`（= `python3 tools/embed_wasm.py`）
+- 產生關卡：`make levels`（= `python3 tools/generate_levels.py [種子]`）
+- 打包網頁：`make web`（= `node build.mjs`）→ `dist/index.html` 與根目錄 `index.html`（GitHub Pages 使用）
+- 測試：`make test`（Python：求解器對暴力法、24 關檢查；JS：WebAssembly 與 JS 版逐一比對、介面與邏輯測試）；
+  `node tests/e2e.cjs` 用 Playwright 做瀏覽器端測試。
 
 ## v6：松果森林主題
 - 名稱改為「松果森林 PINECONE GROVE」；貓咪改成松鼠，色塊稱為松林。
@@ -41,7 +55,7 @@
 - 24 道全新關卡（5×5、7×7、9×9 各 8 關），全部重新產生：每關唯一解、每個色塊相連，且與舊關卡都不同。
   每種尺寸由易到難排列：5×5 是 3 關直接排除＋5 關交叉推理；7×7 是 2＋4＋2 關進階試探；9×9 是 1＋4＋3。
   （5×5 棋盤太小，產生不出需要進階試探的題目。）
-- 產生器：`node tools/generate-levels.cjs [種子]`。做法是先放好答案，從答案格長出色塊，
+- 產生器：`python3 tools/generate_levels.py [種子]`（v9 起改為 Python）。做法是先放好答案，從答案格長出色塊，
   若還有第二組解，就把那組解的一隻松鼠所在格子改劃給鄰近色塊，直到只剩唯一解，再依推理技巧分級。
 - 破解模式的「載入你提供的 9×9 範例」改為直接內建你最早那題，不再跟著關卡變動。
 - 遊戲進度改用新的儲存位置，舊關卡的進度不會套到新關卡上（偏好設定與破解模式的自訂棋盤保留）。
@@ -78,3 +92,9 @@
 ## v8.1.1：叉號與工具列排版
 - 手動叉號加大加粗；自動排除的叉號也加大、加深，但仍比手動叉號淡，一眼能分辨。
 - 「提示程度」標題移到選單上方，提示、工具、動作三排左右對齊；工具列與按鈕列之間補上間距。
+
+## v9：C ＋ Python 改寫
+- 求解演算法改用 C 撰寫（`c/solver.c`），編譯成 WebAssembly 給網頁使用；與原 JavaScript 版在 323 個棋盤上結果、搜尋節點數與推理軌跡完全一致。
+- 關卡產生器與難度分級改用 Python（`tools/generate_levels.py`、`tools/logic.py`），透過 ctypes 呼叫同一份 C 求解器；同一種子產生的關卡與舊 JS 產生器逐位元組相同。
+- 新增 Python 測試（`tests/test_solver.py`、`tests/test_levels.py`）與 `Makefile`。
+- 網址、介面與玩法都不變。
