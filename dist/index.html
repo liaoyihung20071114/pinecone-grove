@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><meta name="theme-color" content="#f5f5f7"><title>松果森林</title><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22aig%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%233f8c64%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23245a42%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2215%22%20fill=%22url%28%23aig%29%22/%3E%3Cpath%20d=%22M26%2010%2015.5%2024.5H21.5L12.5%2037H19.5L10.5%2049.5H41.5L32.5%2037H39.5L30.5%2024.5H36.5Z%22%20fill=%22%23fbf6ea%22%20stroke=%22%23fbf6ea%22%20stroke-width=%223%22%20stroke-linejoin=%22round%22/%3E%3Crect%20x=%2223.5%22%20y=%2249%22%20width=%225%22%20height=%227%22%20rx=%221.5%22%20fill=%22%23fbf6ea%22/%3E%3Cg%20transform=%22translate%2836%2030%29%20scale%28.27%29%22%3E%3Cpath%20d=%22M58%2093C79%2093%2093%2080%2091%2060%2089.5%2045%2093%2031%2087%2018%2081%206%2066%203%2057%209%2050.5%2013.5%2050.5%2023%2057%2026%2061.5%2028%2065%2025.5%2066.5%2022.5%2071.5%2030%2071%2042%2066.5%2052%2062.5%2061%2066%2080%2056%2093Z%22%20fill=%22%23f6b26b%22/%3E%3Cpath%20d=%22M15%2045C15%2040%2018%2035%2023%2032.5%2025.5%2031%2028%2030%2031%2029.6C31.6%2025.5%2033.2%2022.6%2035.4%2022.4%2037.8%2022.2%2039.3%2025.6%2040%2029.8C44%2031.5%2046.5%2035.5%2047%2040%2053%2044%2059%2052%2062.5%2062%2066%2072%2064.5%2086%2057%2092.5H27.5C23%2092.5%2022.5%2087%2027%2086.8L36.5%2086.5C34%2080%2033%2072%2033.5%2065.5%2030%2065.5%2026.5%2064.5%2024.5%2062.5%2022.8%2060.8%2023.8%2058.4%2026.2%2058.6L32%2059C30%2056%2027.6%2053.7%2024.5%2052.3%2021.5%2051%2018.5%2050%2016.6%2048.5%2015.6%2047.6%2015%2046.4%2015%2045Z%22%20fill=%22%23e2803a%22/%3E%3Cpath%20d=%22M33.5%2065.5C33%2072%2034%2080%2036.5%2086.5L44%2086.4C42%2080%2041.5%2071%2042.5%2063.5%2040%2061%2036.5%2059.5%2032%2059%2032.8%2061.2%2033.4%2063.3%2033.5%2065.5Z%22%20fill=%22%23f2d2a6%22/%3E%3Ccircle%20cx=%2226.5%22%20cy=%2238.5%22%20r=%222.7%22%20fill=%22%232a170c%22/%3E%3Ccircle%20cx=%2215.8%22%20cy=%2244.6%22%20r=%221.6%22%20fill=%22%232a170c%22/%3E%3C/g%3E%3C/svg%3E"><link rel="apple-touch-icon" href="data:image/png;base64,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"><meta name="claude:search" content="松果森林是一款色塊推理益智遊戲：在棋盤上放松鼠，每行、每列、每片松林各一隻，且松鼠不能相鄰。簡潔的蘋果風介面、半透明導覽列與扁平松鼠圖示，另有輸入任意題目自動求解的破解模式。類似皇后謎題、Star Battle 或 Queens 類邏輯遊戲。"><meta name="description" content="松果森林：色塊、行列與相鄰規則的推理小遊戲，附破解模式。"><meta name="color-scheme" content="light dark"><style>
+/* 松果森林：原版的暖米白、松綠與淡綠面板，加上蘋果風的系統字型、留白、毛玻璃導覽列與 iOS 控制項。 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f7f5ef,#111915);
+  --card:light-dark(#ffffff,#1a2420);
+  --panel:light-dark(#fbfcf7,#18221e);
+  --fill:light-dark(#e8ece1,#26322d);
+  --fill2:light-dark(#f1f4ec,#212c27);
+  --ink:light-dark(#263f39,#e8efe9);
+  --muted:light-dark(#6d7e70,#9fb2a5);
+  --line:light-dark(#e1e7dc,#2c3a33);
+  --tint:light-dark(#276653,#6cc49c);
+  --tint-soft:light-dark(#e5eee0,#1f3a2e);
+  --on-tint:light-dark(#ffffff,#000000);
+  --accent:light-dark(#c47a3a,#e8a86a);
+  --brand:light-dark(#2f6b50,#3d8a66);
+  --far:light-dark(#c9ddc6,#1c3128);--far2:light-dark(#b5cfb3,#182a22);--near:light-dark(#7fae8c,#2a4d3b);--near2:light-dark(#6a9b78,#234232);--trunk:light-dark(#9a6a44,#5a3c26);
+  --accent-soft:light-dark(#f0f6e9,#1c2b23);
+  --danger:light-dark(#d70015,#ff453a);
+  --shadow:0 8px 25px light-dark(#284d360d,#00000040);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Helvetica Neue","Noto Sans TC","Microsoft JhengHei",sans-serif;
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Noto Sans TC",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+button:disabled{cursor:default;opacity:.35}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid light-dark(#0071e3,#0a84ff);outline-offset:2px}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.15;letter-spacing:-.01em}
+.icon{width:20px;height:20px;flex-shrink:0;vertical-align:middle}
+.gutter,.nav-in,.hero,main{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+
+/* ---------- 導覽列 ---------- */
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:21}
+.site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:light-dark(#f7f5efcc,#111915cc);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid light-dark(#0000001a,#ffffff1f)}
+.nav-in{max-width:1180px;margin:auto;height:56px;display:flex;align-items:center;gap:12px;box-sizing:content-box;padding-top:0;padding-bottom:0}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;font-size:19px;font-weight:600;margin-right:auto;white-space:nowrap}
+.brand-mark{display:block;width:36px;height:36px;flex:none}
+.brand-mark svg{display:block;width:100%;height:100%;filter:drop-shadow(0 1px 2px #00000026)}
+.mode-nav{display:flex;padding:2px;border-radius:9px;background:var(--fill)}
+.mode-nav button{border:0;background:none;border-radius:7px;padding:5px 18px;min-height:32px;font-size:14px;font-weight:500}
+.mode-nav .active{background:var(--card);color:var(--tint);font-weight:600;box-shadow:0 1px 3px #0000001f,0 0 0 .5px #0000000a}
+.button.plain{border:0;background:none;color:var(--tint);padding:6px 8px;min-height:44px;font-weight:500}
+.button.plain:hover:not(:disabled){background:none;opacity:.7}
+
+/* ---------- 標題 ---------- */
+.hero{position:relative;max-width:1180px;margin:auto;background:radial-gradient(ellipse 50% 70% at 22% 20%,light-dark(#e3eedb,#1a2e24),transparent 70%),radial-gradient(ellipse 40% 60% at 80% 30%,light-dark(#f6e4cf,#2c2118),transparent 70%);padding-top:clamp(40px,7vw,88px);padding-bottom:clamp(64px,10vw,120px);text-align:center;box-sizing:content-box}
+.grove{position:absolute;bottom:0;width:clamp(150px,22vw,300px);height:auto;pointer-events:none}
+.grove-l{left:0}.grove-r{right:0}
+.intro,.hero-art{position:relative}
+.hero-art{display:flex;justify-content:center;align-items:flex-end;gap:10px;margin-bottom:18px}
+.hero-art svg{width:30px;height:30px}.hero-art .big{width:64px;height:64px}
+.intro h1{font-size:clamp(34px,5.4vw,56px);font-weight:700;line-height:1.07;letter-spacing:-.02em}
+.intro p{margin:16px auto 0;font-size:clamp(17px,1.8vw,21px);color:var(--muted);max-width:32em}
+.solver-intro{display:none}
+body:has(#solver-view:not([hidden])) .solver-intro{display:block}
+body:has(#solver-view:not([hidden])) .play-intro{display:none}
+
+/* ---------- 版面 ---------- */
+main{max-width:1180px;margin:auto;padding-bottom:calc(64px + env(safe-area-inset-bottom,0px));box-sizing:content-box}
+.play-layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start}
+.solver-layout{display:grid;grid-template-columns:320px minmax(0,1fr);gap:20px;align-items:start}
+.game-sidebar,.editor-sidebar,.solver-layout>div{display:grid;gap:20px}
+
+/* ---------- 卡片 ---------- */
+.board-card,.panel,.result-card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+.panel{background:var(--panel)}
+.board-card{padding:clamp(16px,2.4vw,28px)}
+.panel{padding:24px}
+.panel h2,.result-card h2{font-size:21px;font-weight:600;margin-bottom:16px}
+.panel summary,.result-card summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;color:var(--tint)}
+.themed-heading{display:flex;align-items:center;gap:8px}
+.themed-heading .icon{color:var(--tint);width:20px;height:20px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;color:var(--accent);margin:0 0 2px}
+.fine-print{font-size:13px;line-height:1.5;color:var(--muted);margin:12px 0 0}
+.field-label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin:20px 0 8px}
+
+.board-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+.board-top h2{font-size:28px;font-weight:700}
+.game-metrics{display:grid;justify-items:end;gap:4px;font-size:15px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+#lives{display:flex;gap:4px}
+#lives .icon{width:20px;height:20px}
+#lives .lost{opacity:.18;filter:grayscale(1)}
+.board-bottom{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted);margin:16px 0}
+
+/* ---------- 棋盤 ---------- */
+.board{display:grid;grid-template-columns:repeat(var(--n,9),minmax(0,1fr));gap:3px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overscroll-behavior:contain;max-width:max(340px,calc(100dvh - 240px));margin-inline:auto}
+.cell{aspect-ratio:1;position:relative;border:0;border-radius:8px;padding:0;display:grid;place-items:center;background:var(--fill);color:#1d1d1f}
+.cell:hover{filter:brightness(1.03)}
+.cell .icon{width:72%;height:72%;pointer-events:none}
+.cell .cross-glyph{width:52%;height:52%;stroke-width:3.4;color:#1d1d1fe6}
+.cell.auto .cross-glyph{width:40%;height:40%;stroke-width:2.6;color:#1d1d1fa6}
+.cell .letter{position:absolute;top:3px;left:5px;font-size:10px;font-weight:600;color:#1d1d1f66;pointer-events:none}
+.cell.unpainted{background:var(--fill2);box-shadow:inset 0 0 0 1px var(--line)}
+.cell.solution{box-shadow:inset 0 0 0 2.5px #1d1d1f}
+.cell.error{box-shadow:inset 0 0 0 3px var(--danger)}
+.cell.fixed:after{content:"";position:absolute;bottom:5px;right:5px;width:7px;height:7px;border-radius:50%;background:#1d1d1f}
+.cell.hint-source{box-shadow:inset 0 0 0 2.5px #1d1d1f}
+.cell.hint-target{outline:2.5px dashed #1d1d1f;outline-offset:-5px}
+.cell.hint-reveal{box-shadow:inset 0 0 0 3px var(--accent)}
+.cell.hint-reveal:before{content:'放這裡';position:absolute;inset:32% 8%;border-radius:6px;background:#fff;color:#1d1d1f;font-size:clamp(9px,1.3vw,13px);font-weight:600;display:grid;place-items:center;z-index:1;pointer-events:none}
+.cell.reviewing{box-shadow:inset 0 0 0 3px var(--accent)}
+.board.mark-mode,.board.erase-mode{outline:2px solid var(--tint);outline-offset:6px;border-radius:10px}
+.board.erase-mode{outline-color:var(--accent)}
+
+/* ---------- 控制項 ---------- */
+.board-toolbar{padding-top:4px}
+.hint-selector{display:flex;flex-direction:column;align-items:stretch;gap:6px;font-size:15px;margin:0 0 12px}
+.hint-selector>span{flex:none;color:var(--muted);font-size:13px;font-weight:600;padding-left:2px}
+.tool-picker{margin:0 0 12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;padding:2px;background:var(--fill);border-radius:10px}
+.tool-picker button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border:0;background:none;border-radius:8px;font-size:15px;font-weight:500}
+.tool-picker .selected{background:var(--card);color:var(--tint);font-weight:600;box-shadow:0 1px 3px #0000001f,inset 0 0 0 1.5px var(--tint)}
+.tool-picker .icon{width:20px;height:20px}
+.editor-tools{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.editor-tools button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border:0;background:var(--fill2);border-radius:10px;font-size:15px;font-weight:500}
+.editor-tools .selected{background:var(--tint);color:var(--on-tint)}
+.editor-tools .icon{width:18px;height:18px}
+.tool-state{font-size:14px;color:var(--muted);margin:10px 0 14px;min-height:21px}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 18px;border:0;border-radius:980px;background:var(--fill);font-size:15px;font-weight:500;line-height:1.25}
+.button:hover:not(:disabled){filter:brightness(.96)}
+.button.primary{background:var(--tint);color:var(--on-tint)}
+.button.full{display:flex;width:100%;margin-top:10px}
+.button.compact{min-height:34px;padding:6px 14px;font-size:13px;white-space:nowrap}
+.action-row{display:flex;align-items:center;gap:8px}
+.action-row>*{flex:1}
+.action-row .icon{width:18px;height:18px}
+.text-button{display:block;border:0;background:none;font-size:15px;padding:10px 0 0;color:var(--tint);min-height:44px;text-align:left}
+select,textarea,input[type=number]{width:100%;border:0;border-radius:10px;background:var(--fill2);font-size:16px}
+select{display:block;padding:10px 12px;min-height:44px;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+textarea{margin-top:12px;min-height:150px;padding:12px;resize:vertical;font:16px/1.5 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.12em}
+.toggle{display:flex;align-items:center;justify-content:space-between;flex-direction:row-reverse;gap:14px;font-size:15px;line-height:1.4;padding:10px 0;margin:0}
+.toggle+.toggle{border-top:1px solid var(--line)}
+.toggle span{flex:1}
+.toggle input{appearance:none;flex:none;width:51px;height:31px;border-radius:999px;background:var(--fill);position:relative;cursor:pointer;margin:0;transition:background .2s}
+.toggle input:before{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 4px #00000033;transition:transform .2s}
+.toggle input:checked{background:var(--tint)}
+.toggle input:checked:before{transform:translateX(20px)}
+.notice{padding-top:14px;margin-top:14px;min-height:36px;font-size:15px;color:var(--muted);overflow-wrap:anywhere;border-top:1px solid var(--line)}
+.notice.error{color:var(--danger)}
+.notice.success{color:var(--tint)}
+
+.size-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;padding:2px;background:var(--fill);border-radius:10px}
+.size-picker button{border:0;border-radius:8px;padding:8px 4px;background:none;font-size:17px;font-weight:600}
+.size-picker small{display:block;font-size:12px;font-weight:400;color:var(--muted);margin-top:2px}
+.size-picker button.selected{background:var(--card);color:var(--tint);box-shadow:0 1px 3px #0000001f,inset 0 0 0 1.5px var(--tint)}
+.palette{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.palette button{aspect-ratio:1;border:0;border-radius:50%;font-size:14px;font-weight:600;color:#1d1d1f;padding:0}
+.palette button.selected{box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--ink)}
+.rules p{margin:10px 0;font-size:16px}
+.rules p:not(.fine-print):before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--brand);margin-right:10px;vertical-align:middle}
+
+/* ---------- 提示 ---------- */
+.hint-card{padding:18px 20px;margin:16px 0 4px;border-radius:16px;background:var(--accent-soft);border:1px solid light-dark(#cadbc0,#2f4a3c)}
+.hint-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hint-heading .eyebrow{margin:0;color:var(--tint)}
+.hint-heading .text-button{padding:0;font-size:14px;min-height:32px}
+.hint-card h3{margin:8px 0 6px;font-size:19px;font-weight:600}
+.hint-card>p{font-size:15px;line-height:1.6;margin:0}
+.hint-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hint-actions .button{font-size:14px;min-height:40px;background:var(--card)}
+
+/* ---------- 結果 ---------- */
+.result-card{padding:24px;background:light-dark(#ebf2e5,#1a2a22);border-color:light-dark(#d9e5d1,#2f4a3c)}
+.result-card>p,.result-card li{font-size:15px;color:var(--muted)}
+.result-card .action-row span{text-align:center;font-weight:600}
+.coordinates{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin:16px 0}
+.coordinates span{font-size:14px;text-align:center;padding:9px 4px;background:var(--card);color:var(--tint);border-radius:10px;font-weight:500}
+
+/* ---------- 對話框 ---------- */
+dialog{color:var(--ink)}
+.end-dialog{width:min(420px,calc(100vw - 32px));max-height:90dvh;border:0;border-radius:24px;padding:0;background:var(--panel);box-shadow:0 20px 60px #00000040}
+.end-dialog::backdrop,.import-dialog::backdrop{background:#00000066;backdrop-filter:blur(6px)}
+.end-content{padding:32px 28px 24px;overflow:auto;max-height:90dvh;text-align:center}
+.end-art{width:84px;height:84px;display:block;margin:0 auto 12px}
+.end-content h2{font-size:24px;font-weight:700;margin:4px 0 8px}
+.end-content>p{font-size:15px;color:var(--muted)}
+.end-actions{display:grid;gap:8px;margin-top:20px}
+.end-actions .button{min-height:50px;font-size:17px}
+.import-dialog{width:min(980px,calc(100vw - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:0;border:0;border-radius:20px;background:var(--card)}
+.import-header{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;border-bottom:1px solid var(--line)}
+.import-header h2{font-size:20px;font-weight:600}
+.import-header .button{width:44px;padding:0}
+.import-body{padding:20px 24px;max-height:calc(100dvh - 100px);overflow:auto;overscroll-behavior:contain}
+.import-body h3{font-size:17px;font-weight:600;margin:0 0 4px}
+.import-crop-layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;margin-top:18px}
+.import-canvas-wrap{display:flex;justify-content:center;background:var(--fill2);border-radius:14px;padding:10px;margin-top:12px}
+.import-canvas-wrap canvas{width:auto;max-width:100%;height:auto;max-height:52vh;touch-action:none;cursor:crosshair}
+.import-crop-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px;border:0;background:var(--fill2);border-radius:12px;padding:12px;margin-top:14px}
+.import-crop-fields legend{float:left;width:100%;font-size:13px;color:var(--muted);margin-bottom:4px}
+.import-crop-fields label{font-size:13px;color:var(--muted)}
+.import-crop-fields input{display:block;margin-top:4px;padding:8px 6px;background:var(--card)}
+#import-tolerance{width:100%;accent-color:var(--tint)}
+#import-filename{overflow-wrap:anywhere}
+.import-review{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
+.import-palette{grid-template-columns:repeat(12,minmax(0,1fr));max-width:640px;margin:14px 0}
+.import-compare{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.import-compare h4{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 8px}
+.import-compare canvas{display:block;width:100%;height:auto;border-radius:10px}
+.import-compare .board{gap:2px;max-width:none}
+.import-compare .cell{font-size:13px;font-weight:600;border-radius:4px}
+.import-uncertain{outline:2.5px dashed #1d1d1f;outline-offset:-3px}
+.review-queue{display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;background:var(--fill2);border-radius:14px;padding:14px;margin:16px 0}
+.review-queue h4{margin:0 0 8px;font-size:14px}
+.review-queue canvas{display:block;width:100%;height:auto;border-radius:8px}
+.review-queue .fine-print:first-child{margin-top:0}
+.review-queue .button{margin:8px 8px 0 0;font-size:14px;background:var(--card)}
+
+.toast{position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);max-width:min(90vw,480px);background:light-dark(#1d1d1fe6,#f5f5f7e6);color:var(--bg);backdrop-filter:blur(20px);font-size:15px;padding:12px 20px;border-radius:14px;z-index:30;text-align:center}
+
+/* ---------- 專注模式 ---------- */
+.focus-mode .hero,.focus-mode .game-sidebar{display:none}
+.focus-mode main{max-width:760px;padding-top:16px}
+.focus-mode .play-layout{display:block}
+
+/* ---------- 動態 ---------- */
+@media(prefers-reduced-motion:no-preference){
+  .cell .cat-glyph{animation:pop .25s cubic-bezier(.2,1.4,.5,1)}
+  .cell.error{animation:shake .3s ease-in-out}
+  @keyframes pop{from{transform:scale(.5);opacity:0}to{transform:none;opacity:1}}
+  @keyframes shake{25%{translate:-3px 0}75%{translate:3px 0}}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* ---------- 窄螢幕 ---------- */
+@media(max-width:900px){
+  .play-layout,.solver-layout{grid-template-columns:minmax(0,1fr)}
+  .game-sidebar,.editor-sidebar{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .board{max-width:none}
+}
+@media(max-width:600px){
+  .nav-in{gap:8px}
+  .button.plain{padding:6px 4px}
+  .hero{text-align:left;padding-top:28px}
+  .hero-art{justify-content:flex-start}
+  .grove{width:120px;opacity:.85}.grove-l{display:none}
+  .board-card{padding:14px;border-radius:18px}
+  .board{gap:2px}
+  .cell{border-radius:5px}
+  .cell .letter{font-size:8px;top:2px;left:3px}
+  .board-top h2{font-size:22px}
+  .tool-picker button{font-size:14px;gap:4px}
+  .action-row .button{padding:10px 8px;font-size:14px}
+  .import-body{padding:16px}
+  .import-crop-layout{grid-template-columns:1fr}
+  .import-palette{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .import-compare{gap:10px}
+  .review-queue{grid-template-columns:90px minmax(0,1fr);gap:12px}
+}
+@media(max-width:380px){.brand span:last-child{display:none}}
+
+/* 分段控制（提示程度、輸入方式） */
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:2px;padding:2px;background:var(--fill);border-radius:10px}
+.seg button{border:0;background:none;border-radius:8px;min-height:36px;padding:6px 8px;font-size:14px;font-weight:500;white-space:nowrap}
+.seg button.selected{background:var(--card);color:var(--tint);font-weight:600;box-shadow:0 1px 3px #0000001f,inset 0 0 0 1.5px var(--tint)}
+.hint-selector .seg{flex:1}
+#hint-seg button[data-level="3"].selected{color:var(--accent);box-shadow:0 1px 3px #0000001f,inset 0 0 0 1.5px var(--accent)}
+.method{margin-top:8px}
+.field-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#solver-method{margin-bottom:4px}
+
+</style></head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="appicon" viewBox="0 0 64 64"><defs><linearGradient id="aig" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f8c64"/><stop offset="1" stop-color="#245a42"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#aig)"/><path d="M26 10 15.5 24.5H21.5L12.5 37H19.5L10.5 49.5H41.5L32.5 37H39.5L30.5 24.5H36.5Z" fill="#fbf6ea" stroke="#fbf6ea" stroke-width="3" stroke-linejoin="round"/><rect x="23.5" y="49" width="5" height="7" rx="1.5" fill="#fbf6ea"/><g transform="translate(36 30) scale(.27)"><path d="M58 93C79 93 93 80 91 60 89.5 45 93 31 87 18 81 6 66 3 57 9 50.5 13.5 50.5 23 57 26 61.5 28 65 25.5 66.5 22.5 71.5 30 71 42 66.5 52 62.5 61 66 80 56 93Z" fill="#f6b26b"/><path d="M15 45C15 40 18 35 23 32.5 25.5 31 28 30 31 29.6C31.6 25.5 33.2 22.6 35.4 22.4 37.8 22.2 39.3 25.6 40 29.8C44 31.5 46.5 35.5 47 40 53 44 59 52 62.5 62 66 72 64.5 86 57 92.5H27.5C23 92.5 22.5 87 27 86.8L36.5 86.5C34 80 33 72 33.5 65.5 30 65.5 26.5 64.5 24.5 62.5 22.8 60.8 23.8 58.4 26.2 58.6L32 59C30 56 27.6 53.7 24.5 52.3 21.5 51 18.5 50 16.6 48.5 15.6 47.6 15 46.4 15 45Z" fill="#e2803a"/><path d="M33.5 65.5C33 72 34 80 36.5 86.5L44 86.4C42 80 41.5 71 42.5 63.5 40 61 36.5 59.5 32 59 32.8 61.2 33.4 63.3 33.5 65.5Z" fill="#f2d2a6"/><circle cx="26.5" cy="38.5" r="2.7" fill="#2a170c"/><circle cx="15.8" cy="44.6" r="1.6" fill="#2a170c"/></g></symbol><symbol id="sq" viewBox="0 0 100 100"><path d="M58 93C79 93 93 80 91 60 89.5 45 93 31 87 18 81 6 66 3 57 9 50.5 13.5 50.5 23 57 26 61.5 28 65 25.5 66.5 22.5 71.5 30 71 42 66.5 52 62.5 61 66 80 56 93Z" fill="#dd8a45"/><path d="M15 45C15 40 18 35 23 32.5 25.5 31 28 30 31 29.6C31.6 25.5 33.2 22.6 35.4 22.4 37.8 22.2 39.3 25.6 40 29.8C44 31.5 46.5 35.5 47 40 53 44 59 52 62.5 62 66 72 64.5 86 57 92.5H27.5C23 92.5 22.5 87 27 86.8L36.5 86.5C34 80 33 72 33.5 65.5 30 65.5 26.5 64.5 24.5 62.5 22.8 60.8 23.8 58.4 26.2 58.6L32 59C30 56 27.6 53.7 24.5 52.3 21.5 51 18.5 50 16.6 48.5 15.6 47.6 15 46.4 15 45Z" fill="#c4622a"/><path d="M33.5 65.5C33 72 34 80 36.5 86.5L44 86.4C42 80 41.5 71 42.5 63.5 40 61 36.5 59.5 32 59 32.8 61.2 33.4 63.3 33.5 65.5Z" fill="#f2d2a6"/><circle cx="26.5" cy="38.5" r="2.7" fill="#2a170c"/><circle cx="15.8" cy="44.6" r="1.6" fill="#2a170c"/></symbol><symbol id="pc" viewBox="0 0 32 32"><path d="M16 3.5c-5 3.5-8 8.5-8 14 0 5.5 3.6 10 8 10s8-4.5 8-10c0-5.5-3-10.5-8-14Z" fill="#a8693a"/><path d="M11.6 13.6 16 16.6l4.4-3M10.6 19.6 16 23.2l5.4-3.6" fill="none" stroke="#f1cfa0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+  <header class="site-header"><div class="nav-in"><a class="brand" href="?mode=play"><span class="brand-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#appicon"/></svg></span><span>松果森林</span></a><nav class="mode-nav" aria-label="切換模式"><button id="play-tab" type="button" class="active">遊戲</button><button id="solver-tab" type="button">破解</button></nav><button id="share" class="button plain" type="button" data-icon-before="share">分享</button></div></header>
+  <div class="hero">
+    <svg class="grove grove-l" viewBox="0 0 300 140" aria-hidden="true"><path d="M40 32L21.0 72.3H29.3L15.0 101.1H24.5L10.2 120.3H69.8L55.5 101.1H65.0L50.7 72.3H59.0Z" fill="var(--far)"/><rect x="36.6" y="119.4" width="6.7" height="8.6" fill="var(--far)"/><path d="M120 12L96.6 61.6H106.8L89.3 97.0H101.0L83.4 120.6H156.6L139.0 97.0H150.7L133.2 61.6H143.4Z" fill="var(--far)"/><rect x="115.9" y="119.4" width="8.3" height="10.6" fill="var(--far)"/><path d="M78 56L61.3 91.3H68.6L56.1 116.5H64.5L52.0 133.3H104.0L91.5 116.5H99.9L87.4 91.3H94.7Z" fill="var(--near)"/><rect x="75.1" y="132.4" width="5.9" height="7.6" fill="var(--near)"/><path d="M170 76L157.3 102.9H162.9L153.3 122.1H159.7L150.2 134.9H189.8L180.3 122.1H186.7L177.1 102.9H182.7Z" fill="var(--near)"/><rect x="167.8" y="134.2" width="4.5" height="5.8" fill="var(--near)"/></svg><svg class="grove grove-r" viewBox="0 0 300 140" aria-hidden="true"><path d="M250 24L229.4 67.7H238.4L222.9 98.9H233.2L217.8 119.7H282.2L266.8 98.9H277.1L261.6 67.7H270.6Z" fill="var(--far)"/><rect x="246.4" y="118.6" width="7.3" height="9.4" fill="var(--far)"/><path d="M180 50L164.1 83.6H171.1L159.2 107.6H167.1L155.2 123.6H204.8L192.9 107.6H200.8L188.9 83.6H195.9Z" fill="var(--far)"/><rect x="177.2" y="122.8" width="5.6" height="7.2" fill="var(--far)"/><path d="M215 44L196.0 84.3H204.3L190.0 113.1H199.5L185.2 132.3H244.8L230.5 113.1H240.0L225.7 84.3H234.0Z" fill="var(--near)"/><rect x="211.6" y="131.4" width="6.7" height="8.6" fill="var(--near)"/><path d="M130 82L118.5 106.4H123.5L114.9 123.8H120.7L112.0 135.4H148.0L139.3 123.8H145.1L136.5 106.4H141.5Z" fill="var(--near)"/><rect x="128.0" y="134.8" width="4.1" height="5.2" fill="var(--near)"/></svg>
+    <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 32 32"><use href="#pc"/></svg><svg class="big" viewBox="0 0 32 32"><use href="#sq"/></svg><svg viewBox="0 0 32 32"><use href="#pc"/></svg></div>
+    <div class="intro play-intro"><h1>讓每隻松鼠，<br>找到牠的松林。</h1></div>
+    <div class="intro solver-intro"><h1>畫下題目，<br>交給演算法。</h1></div>
+  </div>
+  <main>
+    <section id="play-view">
+      <div class="play-layout"><section class="board-card"><div class="board-top"><div><span id="game-category" class="eyebrow"></span><h2 id="game-title"></h2></div><button id="focus-toggle" type="button" class="button compact" aria-pressed="false">專注棋盤</button><div class="game-metrics"><span id="lives"></span><span id="game-time">00:00</span></div></div><div id="game-board" class="board" role="group" aria-label="遊戲棋盤" aria-describedby="gesture-help"></div><div class="board-bottom"><span id="game-progress"></span><span id="mark-count"></span></div>
+        <section id="hint-card" class="hint-card" hidden aria-live="polite"><div class="hint-heading"><span id="hint-badge" class="eyebrow"></span><button id="hint-close" type="button" class="text-button">收起提示</button></div><h3 id="hint-title"></h3><p id="hint-text"></p><div class="hint-actions"><button id="hint-apply" type="button" class="button" hidden></button><button id="hint-more" type="button" class="button">再多一點</button><button id="hint-alternative" type="button" class="button">換個方向</button></div></section>
+        <div class="board-toolbar"><div class="hint-selector"><span>提示程度</span><div id="hint-seg" class="seg" role="group" aria-label="提示程度"><button type="button" data-level="1" title="指出該看哪一行、哪一列或哪片松林">方向</button><button type="button" data-level="2" title="說明推理原因並標出範圍">推理</button><button type="button" data-level="3" title="直接標出一隻松鼠的位置">答案</button></div><select id="hint-level" hidden><option value="1">方向</option><option value="2">推理</option><option value="3">答案</option></select></div><div id="game-tools" class="tool-picker" aria-label="棋盤工具"><button type="button" data-tool="cat" data-icon-before="cat">放松鼠</button><button type="button" data-tool="mark" data-icon-before="cross">打叉叉</button><button type="button" data-tool="erase" data-icon-before="erase">擦叉叉</button></div><p id="tool-state" class="tool-state" role="status" hidden></p><div class="action-row"><button id="game-undo" class="button" data-icon-before="undo" title="復原整筆操作">復原</button><button id="game-redo" class="button" data-icon-before="redo">重做</button><button id="game-hint" class="button" data-icon-before="hint">推理提示</button></div></div>
+        <div id="game-notice" class="notice" role="status" aria-live="polite"></div><button id="game-reset" type="button" class="button full">重新開始這一關</button><button id="next-level" class="button primary full" type="button" hidden data-icon-before="arrow">下一關</button>
+      </section><aside class="game-sidebar"><section class="panel"><h2 class="themed-heading" data-icon-before="tree">選一片森林</h2><div id="size-picker" class="size-picker"><button data-size="5">5 × 5<small>小棋盤</small></button><button data-size="7">7 × 7<small>中棋盤</small></button><button data-size="9">9 × 9<small>大棋盤</small></button></div><label class="field-label" for="level-select">關卡</label><select id="level-select"></select><label class="field-label" for="difficulty-filter">推理難度（依解法分級）</label><select id="difficulty-filter"><option value="all">全部難度</option><option value="basic">直接排除</option><option value="cross">交叉推理</option><option value="advanced">進階試探</option></select><p id="difficulty-note" class="fine-print" hidden></p><label class="field-label" for="play-mode">遊玩方式（切換會重開本關）</label><select id="play-mode"><option value="challenge">挑戰 · 三次機會</option><option value="practice">練習 · 不扣機會</option></select><button id="daily-toggle" type="button" class="button full">每日挑戰</button><p id="daily-date" class="fine-print" hidden></p></section>
+        <section class="panel"><h2>順手標記</h2><label class="toggle"><input id="straight-mark" type="checkbox"><span>直線鎖定：橫劃或直劃時保持同一排</span></label><label class="toggle"><input id="auto-mark" type="checkbox" checked><span>自動標記被松鼠排除的格子</span></label><button id="clear-game-marks" class="button full" data-icon-before="cross">清除手動叉號</button><p id="gesture-help" hidden>打叉模式：空格起筆一路加叉；叉號起筆一路擦叉。</p></section>
+        <section class="panel rules"><h2 class="themed-heading" data-icon-before="tree">松鼠的相處之道</h2><p>每片松林（色塊）恰好一隻松鼠。</p><p>每行、每列各有一隻松鼠。</p><p>松鼠不能相鄰，包含斜角，免得搶松果。</p></section></aside></div>
+    </section>
+    <section id="solver-view" hidden><div class="solver-layout"><aside class="editor-sidebar"><section class="panel"><h2>輸入題目</h2><div id="solver-method" class="seg" role="group" aria-label="輸入方式"><button type="button" data-method="paint">手動塗色</button><button type="button" data-method="image">截圖匯入</button><button type="button" data-method="text">文字輸入</button></div>
+<div class="method" data-method="paint"><div class="field-pair"><div><label for="solver-size" class="field-label">棋盤大小</label><select id="solver-size"><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option selected>9</option><option>10</option><option>11</option><option>12</option></select></div><div><label for="solver-colors" class="field-label">顏色數</label><select id="solver-colors"></select></div></div><p class="field-label">目前色塊 <span id="selected-color">A</span></p><div id="palette" class="palette" role="group" aria-label="色塊選擇"></div></div>
+<div class="method" data-method="image" hidden><button id="image-import" class="button primary full" data-icon-before="image">選擇截圖</button></div>
+<div class="method" data-method="text" hidden><textarea id="grid-text" spellcheck="false" aria-label="文字色塊棋盤" placeholder="每行一列，A–P 代表顏色"></textarea><button id="apply-text" class="button full">套用</button></div></section>
+<section class="panel"><h2>編輯條件</h2><div id="solver-tools" class="editor-tools"><button data-tool="paint">塗色</button><button data-tool="cat" data-icon-before="cat">已知松鼠</button><button data-tool="mark" data-icon-before="cross">排除格</button><button data-tool="blank">清格</button></div><label class="toggle"><input id="solver-straight" type="checkbox"><span>排除格直線鎖定</span></label><div class="action-row"><button id="solver-undo" class="button" data-icon-before="undo">復原</button><button id="solver-redo" class="button" data-icon-before="redo">重做</button></div><button id="clear-solver-marks" class="button full">只清除排除格</button><button id="solver-clear" class="text-button">清空自訂棋盤</button></section></aside>
+        <div><section class="board-card"><div class="board-top"><h2 id="editor-title">自訂棋盤</h2><span id="painted-count" class="fine-print"></span></div><div id="solver-board" class="board" role="group" aria-label="自訂棋盤"></div><div class="board-bottom"><span id="region-count"></span><span id="condition-count"></span></div><div id="solver-notice" class="notice" role="status" aria-live="polite">請先設定色塊與已知條件。</div><button id="solve-button" class="button primary full">開始演算</button><button id="cancel-solve" class="button full" hidden>停止演算</button></section><section id="solver-result" class="result-card" hidden><h2 id="result-title"></h2><p id="result-summary"></p><div id="solution-nav" class="action-row" hidden><button id="prev-solution" class="button">上一組</button><span id="solution-number"></span><button id="next-solution" class="button">下一組</button></div><div id="answer-coordinates" class="coordinates"></div><details><summary>查看演算邏輯</summary><ol id="logic-trace"></ol><p id="search-stats" class="fine-print"></p></details></section></div></div></section>
+  </main>
+  <dialog id="game-end-dialog" class="end-dialog" aria-labelledby="end-title"><div class="end-content"><svg class="end-art" viewBox="0 0 32 32" aria-hidden="true"><use href="#sq"/></svg><span id="end-eyebrow" class="eyebrow"></span><h2 id="end-title"></h2><p id="end-summary"></p><div class="end-actions"><button id="end-restart" type="button" class="button primary">重新開始這一關</button><button id="end-next" type="button" class="button" hidden>前往下一關</button><button id="end-share" type="button" class="button" hidden>複製本日成績</button><button id="end-review" type="button" class="button">回看棋盤</button></div></div></dialog>
+  <dialog id="image-import-dialog" class="import-dialog" aria-labelledby="import-title"><div class="import-header"><h2 id="import-title">從截圖辨識棋盤</h2><button id="import-close" class="button" aria-label="關閉" data-icon="cross"></button></div><div class="import-body"><div class="action-row"><button id="import-choose" class="button" data-icon-before="image">選擇／更換圖片</button><span id="import-filename" class="fine-print"></span><input id="import-file" type="file" accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp" hidden></div><p id="import-status" class="notice" role="status" aria-live="polite"></p><div id="import-workspace" hidden><div class="import-crop-layout"><div><h3>1. 確認棋盤範圍</h3><p class="fine-print">拖曳綠框，四邊貼齊最外排格子，不包含外側白框。</p><div class="import-canvas-wrap"><canvas id="import-canvas" width="1" height="1" aria-label="範圍預覽，可使用百分比欄位調整"></canvas></div></div><div class="import-settings"><label for="import-size" class="field-label">棋盤大小（請核對）</label><select id="import-size"><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option selected>9</option><option>10</option><option>11</option><option>12</option></select><button id="import-auto-crop" class="button full">重新自動框選</button><button id="import-guess-size" class="button full" type="button">猜測棋盤格數</button><p id="import-size-guess" class="fine-print"></p><fieldset class="import-crop-fields"><legend>精細調整（%）</legend><label>左側<input id="import-crop-x" type="number" min="0" max="100" step="0.01"></label><label>上方<input id="import-crop-y" type="number" min="0" max="100" step="0.01"></label><label>寬度<input id="import-crop-width" type="number" min="0.01" max="100" step="0.01"></label><label>高度<input id="import-crop-height" type="number" min="0.01" max="100" step="0.01"></label></fieldset><label for="import-tolerance" class="field-label">色彩合併程度 <output id="import-tolerance-value">12</output></label><input id="import-tolerance" type="range" min="4" max="30" value="12"><p class="fine-print">相似顏色被拆開時調高；不同色塊被合併時調低。</p><button id="import-recognize" class="button primary full" disabled>辨識色塊／重新辨識</button></div></div><section id="import-review" class="import-review" hidden><h3>2. 對照原圖、修正色塊</h3><p id="import-review-summary" class="notice" role="status"></p><div id="import-palette" class="palette import-palette"></div><section id="import-review-queue" class="review-queue" hidden><div><h4 id="import-review-cell"></h4><canvas id="import-cell-source" width="1" height="1" aria-label="目前待核對格子的原圖放大"></canvas></div><div><p id="import-review-progress" class="fine-print"></p><p class="fine-print">核對放大原圖與字母；有誤時先選字母，再點預覽格子修正。</p><button id="import-review-ack" class="button" type="button">這格色塊正確</button><button id="import-review-next" class="button" type="button">下一個待核對格</button></div></section><div class="import-compare"><div><h4>原圖</h4><canvas id="import-reference" width="1" height="1"></canvas></div><div><h4>辨識預覽（可點選修正）</h4><div id="import-preview" class="board"></div></div></div><p class="fine-print">先選字母，再點格子修正。只辨識色塊，松鼠與叉號可在匯入後手動補上。</p><label class="toggle"><input id="import-confirmed" type="checkbox"><span>我已確認格數與色塊和原圖一致</span></label><button id="import-accept" class="button primary full" disabled>確認並匯入棋盤</button></section></div></div></dialog>
+  <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
+<script id="worker-src" type="text/plain">(function(root){
+  'use strict';
+  function conflicts(n,regions,cats){const out=new Set();for(let a=0;a<cats.length;a++)for(let b=a+1;b<cats.length;b++){const i=cats[a],j=cats[b],r=Math.floor(i/n),s=Math.floor(j/n),c=i%n,d=j%n;if(r===s||c===d||regions[i]===regions[j]||(Math.abs(r-s)<=1&&Math.abs(c-d)<=1)){out.add(i);out.add(j);}}return [...out];}
+  function validate({n,regions,fixed=[],blocked=[]}){
+    if(!Number.isInteger(n)||n<4||n>12)throw Error('棋盤大小須為 4–12 格。');
+    if(!Array.isArray(regions)||regions.length!==n*n||regions.some(x=>!Number.isInteger(x)||x<0||x>=16))throw Error('請先為每一格指定色塊。');
+    if(new Set(regions).size<n)throw Error('至少需要 '+n+' 種色塊（每行一隻松鼠，每種顏色最多一隻）。');
+    for(const list of [fixed,blocked])if(!Array.isArray(list)||new Set(list).size!==list.length||list.some(i=>!Number.isInteger(i)||i<0||i>=n*n))throw Error('已知位置資料不完整。');
+    if(fixed.some(i=>blocked.includes(i)))throw Error('同一格不能同時有松鼠與排除標記。');
+    if(conflicts(n,regions,fixed).length)throw Error('已知松鼠互相衝突，請檢查行列、色塊及相鄰格。');
+  }
+  function excluded(n,regions,cats){const out=new Set();for(const j of cats)for(let i=0;i<n*n;i++)if(i!==j&&(Math.floor(i/n)===Math.floor(j/n)||i%n===j%n||regions[i]===regions[j]||(Math.abs(Math.floor(i/n)-Math.floor(j/n))<=1&&Math.abs(i%n-j%n)<=1)))out.add(i);cats.forEach(i=>out.delete(i));return out;}
+  function solve(p,options={}){
+    validate(p);const {n,regions,fixed=[],blocked=[]}=p,start=Date.now(),limit=options.limit||50,maxNodes=options.maxNodes||2000000,timeout=options.timeout||5000;
+    // 優化：用型別陣列取代 Set；每一層除了「挑候選最少的行」之外，
+    // 也檢查是否有尚未使用的列已經沒有候選格；顏色數等於棋盤大小時（每色恰好一隻），也檢查尚未使用的顏色。
+    // 顏色數多於棋盤大小時，規則是「每種顏色最多一隻」。
+    // 這只剪掉不可能有解的分支，因此解答、順序與第一組解的推理軌跡都與原版相同。
+    let used=0;for(const g of regions)used|=1<<g;const all=(1<<n)-1,mustUseAll=new Set(regions).size===n,banned=new Uint8Array(n*n),region=Int32Array.from(regions),assigned=new Int32Array(n).fill(-1),solutions=[],trace=[],buf=new Int32Array(n*n);
+    let columns=0,colors=0,nodes=0,stopReason=null,firstTrace=[];
+    for(const i of blocked)banned[i]=1;
+    for(const i of fixed){assigned[Math.floor(i/n)]=i%n;columns|=1<<(i%n);colors|=1<<region[i];}
+    function search(depth,cols,gs){
+      if(stopReason)return;if(++nodes>maxNodes){stopReason='nodes';return;}if((nodes&127)===0&&Date.now()-start>timeout){stopReason='timeout';return;}
+      if(depth===n){solutions.push(Array.from(assigned));if(solutions.length===1)firstTrace=trace.map(x=>({...x}));if(solutions.length>=limit)stopReason='limit';return;}
+      let row=-1,best=n+1,colSeen=0,colorSeen=0;
+      for(let r=0;r<n;r++){
+        if(assigned[r]>=0)continue;
+        const up=r>0?assigned[r-1]:-1,down=r<n-1?assigned[r+1]:-1;let count=0;
+        for(let c=0,i=r*n;c<n;c++,i++){
+          if(banned[i]||(cols>>c)&1||(gs>>region[i])&1)continue;
+          if(up>=0&&c-up<=1&&up-c<=1)continue;if(down>=0&&c-down<=1&&down-c<=1)continue;
+          count++;colSeen|=1<<c;colorSeen|=1<<region[i];
+        }
+        if(!count)return;
+        if(count<best){best=count;row=r;}
+      }
+      if(((cols|colSeen)&all)!==all||(mustUseAll&&((gs|colorSeen)&used)!==used))return;
+      const up=row>0?assigned[row-1]:-1,down=row<n-1?assigned[row+1]:-1,base=depth*n;let k=0;
+      for(let c=0,i=row*n;c<n;c++,i++){
+        if(banned[i]||(cols>>c)&1||(gs>>region[i])&1)continue;
+        if(up>=0&&c-up<=1&&up-c<=1)continue;if(down>=0&&c-down<=1&&down-c<=1)continue;
+        buf[base+k++]=c;
+      }
+      for(let j=0;j<k;j++){const col=buf[base+j];assigned[row]=col;trace.push({row,col,candidates:k});search(depth+1,cols|(1<<col),gs|(1<<region[row*n+col]));trace.pop();assigned[row]=-1;if(stopReason)break;}
+    }
+    search(fixed.length,columns,colors);return {solutions,complete:!stopReason,stopReason,nodes,elapsed:Date.now()-start,trace:firstTrace};
+  }
+  function reasoningHints({n,regions,cats=[]}){
+    const banned=excluded(n,regions,cats),free=regions.flatMap((_,i)=>!cats.includes(i)&&!banned.has(i)?[i]:[]),hints=[],letters='ABCDEFGHIJKL';
+    for(let g=0;g<n;g++){const cells=free.filter(i=>regions[i]===g);if(cells.length===1)hints.push('先觀察色塊 '+letters[g]+'：排除與已放松鼠同行、同列或相鄰的格子，再數一數還有幾格可放。');if(cells.length>1){const rows=new Set(cells.map(i=>Math.floor(i/n))),cols=new Set(cells.map(i=>i%n));if(rows.size===1)hints.push('色塊 '+letters[g]+' 的可用格都集中在同一行。這一行的其他顏色還能放松鼠嗎？');if(cols.size===1)hints.push('色塊 '+letters[g]+' 的可用格都集中在同一列。這一列的其他顏色還能放松鼠嗎？');}}
+    for(let r=0;r<n;r++)if(free.filter(i=>Math.floor(i/n)===r).length===1)hints.push('先看第 '+(r+1)+' 行：依照同列、同色及相鄰規則排除位置，再數一數剩下的可能。');
+    return hints.length?hints:['從可用格較少的色塊開始，比較每種放法是否讓其他行、列或色塊無處可放。手動叉號只是筆記，必要時可以擦除重新檢查。'];
+  }
+  const api={validate,conflicts,excluded,solve,reasoningHints};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.CatEngine=api;
+})(typeof globalThis!=='undefined'?globalThis:this);
+
+
+onmessage=event=>{try{postMessage({ok:true,result:CatEngine.solve(event.data,{limit:50,timeout:10000,maxNodes:2000000})});}catch(error){postMessage({ok:false,error:error.message});}};
+</script>
+<script>try{window.CAT_WORKER_URL=URL.createObjectURL(new Blob([document.getElementById("worker-src").textContent],{type:"text/javascript"}));}catch(e){}</script>
+<script>
+window.Icon=(name,extra='')=>{
+  const paths={cat:'<path d="M18 28c7 0 11-5 11-11 0-7-5-12-10-12-3 0-5 2-5 5 0 2 2 4 4 4"/><path d="M17 28H9c-1.5 0-2-1.5-1-2.5l1.5-1.5c-2-1.5-3-4-2-7l-3-1c-1-.5-1-2 0-2.5L7 12c0-3 2-5 4-5.5L12 4l1.5 3c2 1 3 3 3 5.5 0 2-1 3.5-2.5 4.5 2.5 1 4 4 3 11Z"/><path d="M10 11.5h.1"/>',pinecone:'<path d="M16 2v3"/><path d="M16 5c-5 3-9 8-9 14 0 6 4 10 9 10s9-4 9-10c0-6-4-11-9-14Z"/><path d="M10 11l6 4 6-4M8.5 17.5l7.5 5 7.5-5"/>',tree:'<path d="M16 3 8 13h4l-6 8h5l-5 6h20l-5-6h5l-6-8h4Z"/><path d="M16 27v3"/>',pineline:'<path d="M16 2v3"/><path d="M16 5c-5 3-9 8-9 14 0 6 4 10 9 10s9-4 9-10c0-6-4-11-9-14Z"/><path d="M10 11l6 4 6-4M8.5 17.5l7.5 5 7.5-5"/>',cross:'<path d="m10 10 12 12m0-12L10 22"/>',erase:'<path d="m5 19 12-13a3 3 0 0 1 4 0l6 6a3 3 0 0 1 0 4L16 28H9L5 24a3 3 0 0 1 0-5Zm6-6 11 10M16 28h13"/>',undo:'<path d="m11 6-7 7 7 7M4 13h14a9 9 0 0 1 0 18"/>',redo:'<path d="m21 6 7 7-7 7m7-7H14a9 9 0 0 0 0 18"/>',heart:'<path d="M16 2v3"/><path d="M16 5c-5 3-9 8-9 14 0 6 4 10 9 10s9-4 9-10c0-6-4-11-9-14Z"/><path d="M10 11l6 4 6-4M8.5 17.5l7.5 5 7.5-5"/>',hint:'<path d="M10 23c0-6-5-6-5-12a11 11 0 0 1 22 0c0 6-5 6-5 12Zm1 4h10m-8 4h6"/>',reset:'<path d="M5 12a12 12 0 1 1 1 12M5 4v9h9"/>',share:'<circle cx="7" cy="16" r="4"/><circle cx="24" cy="6" r="4"/><circle cx="24" cy="26" r="4"/><path d="m10 14 10-6m-10 10 10 6"/>',image:'<rect x="4" y="5" width="24" height="22" rx="4"/><circle cx="11" cy="12" r="2"/><path d="m5 24 8-8 5 5 4-5 6 7"/>',grid:'<rect x="4" y="4" width="24" height="24" rx="4"/><path d="M12 4v24m8-24v24M4 12h24M4 20h24"/>',check:'<path d="m6 17 7 7L27 8"/>',arrow:'<path d="M5 16h22m-8-8 8 8-8 8"/>'};
+  if(name==='cat'||name==='pinecone'||name==='heart')return '<svg class="icon sprite '+extra+'" viewBox="0 0 32 32" aria-hidden="true"><use href="#'+(name==='cat'?'sq':'pc')+'"/></svg>';
+  return '<svg class="icon '+extra+'" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(paths[name]||paths.grid)+'</svg>';
+};
+
+</script>
+<script>
+(function(root){
+  'use strict';
+  function conflicts(n,regions,cats){const out=new Set();for(let a=0;a<cats.length;a++)for(let b=a+1;b<cats.length;b++){const i=cats[a],j=cats[b],r=Math.floor(i/n),s=Math.floor(j/n),c=i%n,d=j%n;if(r===s||c===d||regions[i]===regions[j]||(Math.abs(r-s)<=1&&Math.abs(c-d)<=1)){out.add(i);out.add(j);}}return [...out];}
+  function validate({n,regions,fixed=[],blocked=[]}){
+    if(!Number.isInteger(n)||n<4||n>12)throw Error('棋盤大小須為 4–12 格。');
+    if(!Array.isArray(regions)||regions.length!==n*n||regions.some(x=>!Number.isInteger(x)||x<0||x>=16))throw Error('請先為每一格指定色塊。');
+    if(new Set(regions).size<n)throw Error('至少需要 '+n+' 種色塊（每行一隻松鼠，每種顏色最多一隻）。');
+    for(const list of [fixed,blocked])if(!Array.isArray(list)||new Set(list).size!==list.length||list.some(i=>!Number.isInteger(i)||i<0||i>=n*n))throw Error('已知位置資料不完整。');
+    if(fixed.some(i=>blocked.includes(i)))throw Error('同一格不能同時有松鼠與排除標記。');
+    if(conflicts(n,regions,fixed).length)throw Error('已知松鼠互相衝突，請檢查行列、色塊及相鄰格。');
+  }
+  function excluded(n,regions,cats){const out=new Set();for(const j of cats)for(let i=0;i<n*n;i++)if(i!==j&&(Math.floor(i/n)===Math.floor(j/n)||i%n===j%n||regions[i]===regions[j]||(Math.abs(Math.floor(i/n)-Math.floor(j/n))<=1&&Math.abs(i%n-j%n)<=1)))out.add(i);cats.forEach(i=>out.delete(i));return out;}
+  function solve(p,options={}){
+    validate(p);const {n,regions,fixed=[],blocked=[]}=p,start=Date.now(),limit=options.limit||50,maxNodes=options.maxNodes||2000000,timeout=options.timeout||5000;
+    // 優化：用型別陣列取代 Set；每一層除了「挑候選最少的行」之外，
+    // 也檢查是否有尚未使用的列已經沒有候選格；顏色數等於棋盤大小時（每色恰好一隻），也檢查尚未使用的顏色。
+    // 顏色數多於棋盤大小時，規則是「每種顏色最多一隻」。
+    // 這只剪掉不可能有解的分支，因此解答、順序與第一組解的推理軌跡都與原版相同。
+    let used=0;for(const g of regions)used|=1<<g;const all=(1<<n)-1,mustUseAll=new Set(regions).size===n,banned=new Uint8Array(n*n),region=Int32Array.from(regions),assigned=new Int32Array(n).fill(-1),solutions=[],trace=[],buf=new Int32Array(n*n);
+    let columns=0,colors=0,nodes=0,stopReason=null,firstTrace=[];
+    for(const i of blocked)banned[i]=1;
+    for(const i of fixed){assigned[Math.floor(i/n)]=i%n;columns|=1<<(i%n);colors|=1<<region[i];}
+    function search(depth,cols,gs){
+      if(stopReason)return;if(++nodes>maxNodes){stopReason='nodes';return;}if((nodes&127)===0&&Date.now()-start>timeout){stopReason='timeout';return;}
+      if(depth===n){solutions.push(Array.from(assigned));if(solutions.length===1)firstTrace=trace.map(x=>({...x}));if(solutions.length>=limit)stopReason='limit';return;}
+      let row=-1,best=n+1,colSeen=0,colorSeen=0;
+      for(let r=0;r<n;r++){
+        if(assigned[r]>=0)continue;
+        const up=r>0?assigned[r-1]:-1,down=r<n-1?assigned[r+1]:-1;let count=0;
+        for(let c=0,i=r*n;c<n;c++,i++){
+          if(banned[i]||(cols>>c)&1||(gs>>region[i])&1)continue;
+          if(up>=0&&c-up<=1&&up-c<=1)continue;if(down>=0&&c-down<=1&&down-c<=1)continue;
+          count++;colSeen|=1<<c;colorSeen|=1<<region[i];
+        }
+        if(!count)return;
+        if(count<best){best=count;row=r;}
+      }
+      if(((cols|colSeen)&all)!==all||(mustUseAll&&((gs|colorSeen)&used)!==used))return;
+      const up=row>0?assigned[row-1]:-1,down=row<n-1?assigned[row+1]:-1,base=depth*n;let k=0;
+      for(let c=0,i=row*n;c<n;c++,i++){
+        if(banned[i]||(cols>>c)&1||(gs>>region[i])&1)continue;
+        if(up>=0&&c-up<=1&&up-c<=1)continue;if(down>=0&&c-down<=1&&down-c<=1)continue;
+        buf[base+k++]=c;
+      }
+      for(let j=0;j<k;j++){const col=buf[base+j];assigned[row]=col;trace.push({row,col,candidates:k});search(depth+1,cols|(1<<col),gs|(1<<region[row*n+col]));trace.pop();assigned[row]=-1;if(stopReason)break;}
+    }
+    search(fixed.length,columns,colors);return {solutions,complete:!stopReason,stopReason,nodes,elapsed:Date.now()-start,trace:firstTrace};
+  }
+  function reasoningHints({n,regions,cats=[]}){
+    const banned=excluded(n,regions,cats),free=regions.flatMap((_,i)=>!cats.includes(i)&&!banned.has(i)?[i]:[]),hints=[],letters='ABCDEFGHIJKL';
+    for(let g=0;g<n;g++){const cells=free.filter(i=>regions[i]===g);if(cells.length===1)hints.push('先觀察色塊 '+letters[g]+'：排除與已放松鼠同行、同列或相鄰的格子，再數一數還有幾格可放。');if(cells.length>1){const rows=new Set(cells.map(i=>Math.floor(i/n))),cols=new Set(cells.map(i=>i%n));if(rows.size===1)hints.push('色塊 '+letters[g]+' 的可用格都集中在同一行。這一行的其他顏色還能放松鼠嗎？');if(cols.size===1)hints.push('色塊 '+letters[g]+' 的可用格都集中在同一列。這一列的其他顏色還能放松鼠嗎？');}}
+    for(let r=0;r<n;r++)if(free.filter(i=>Math.floor(i/n)===r).length===1)hints.push('先看第 '+(r+1)+' 行：依照同列、同色及相鄰規則排除位置，再數一數剩下的可能。');
+    return hints.length?hints:['從可用格較少的色塊開始，比較每種放法是否讓其他行、列或色塊無處可放。手動叉號只是筆記，必要時可以擦除重新檢查。'];
+  }
+  const api={validate,conflicts,excluded,solve,reasoningHints};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.CatEngine=api;
+})(typeof globalThis!=='undefined'?globalThis:this);
+
+</script>
+<script>
+(function(root){
+  'use strict';
+  const E=root.CatEngine||(typeof require!=='undefined'?require('./engine.js'):null),letters='ABCDEFGHIJKL';
+  const unique=a=>[...new Set(a)],row=(i,n)=>Math.floor(i/n),col=(i,n)=>i%n;
+  function touches(a,b,n,regions){return row(a,n)===row(b,n)||col(a,n)===col(b,n)||regions[a]===regions[b]||(Math.abs(row(a,n)-row(b,n))<=1&&Math.abs(col(a,n)-col(b,n))<=1);}
+  function board(p,cats,marks){
+    const {n,regions}=p,banned=E.excluded(n,regions,cats),notes=new Set(marks),free=regions.flatMap((_,i)=>!cats.includes(i)&&!banned.has(i)&&!notes.has(i)?[i]:[]),groups=[];
+    for(const type of ['row','column','region'])for(let k=0;k<n;k++){
+      const matches=i=>type==='row'?row(i,n)===k:type==='column'?col(i,n)===k:regions[i]===k;
+      if(cats.some(matches))continue;
+      const all=regions.flatMap((_,i)=>matches(i)?[i]:[]),cells=free.filter(matches),name=type==='row'?'第 '+(k+1)+' 行':type==='column'?'第 '+(k+1)+' 列':'色塊 '+letters[k];groups.push({type,key:k,name,all,cells});
+    }
+    return {n,regions,banned,free,groups};
+  }
+  function deductions(p,cats=[],marks=[]){
+    const b=board(p,cats,marks),{n,regions,free,groups}=b,moves=[];
+    const add=(kind,rank,scope,intro,detail,targets=[],cat=null)=>{if(targets.length||cat!==null)moves.push({kind,rank,scope:unique(scope),intro,detail,targets:unique(targets),cat});};
+    for(const g of groups)if(g.cells.length===1)add('single',1,g.all,'先看看'+g.name+'，依規則排除後還剩幾個候選格？',g.name+'排除已放松鼠造成的限制和你的叉號後，只剩 1 個候選格。因為這個範圍必須恰好有一隻松鼠，所以那個候選格不能再排除。',[],g.cells[0]);
+    for(const g of groups){
+      if(g.cells.length<2)continue;
+      const dimensions=g.type==='region'?['row','column']:['region'];
+      for(const dimension of dimensions){const keys=unique(g.cells.map(i=>dimension==='row'?row(i,n):dimension==='column'?col(i,n):regions[i]));if(keys.length!==1)continue;const other=groups.find(x=>x.type===dimension&&x.key===keys[0]);if(!other)continue;const targets=other.cells.filter(i=>!g.cells.includes(i));add('locked',2,[...g.all,...other.all],'觀察'+g.name+'的候選格：它們是否全落在同一個'+(dimension==='region'?'色塊':'行列')+'裡？',g.name+'還有 '+g.cells.length+' 個候選格，全部位於'+other.name+'。這個範圍必須保留給'+g.name+'的松鼠，因此'+other.name+'其餘 '+targets.length+' 個候選格可以排除。',targets);}
+    }
+    for(const dimension of ['row','column']){
+      const regionsLeft=groups.filter(g=>g.type==='region');
+      for(let a=0;a<regionsLeft.length;a++)for(let c=a+1;c<regionsLeft.length;c++){
+        const x=regionsLeft[a],y=regionsLeft[c],keys=unique([...x.cells,...y.cells].map(i=>dimension==='row'?row(i,n):col(i,n)));if(keys.length!==2||!x.cells.length||!y.cells.length)continue;
+        const targets=free.filter(i=>keys.includes(dimension==='row'?row(i,n):col(i,n))&&regions[i]!==x.key&&regions[i]!==y.key),axis=dimension==='row'?'行':'列';
+        add('pair',3,[...x.all,...y.all],x.name+'與'+y.name+'各需要一隻松鼠，看看它們是否共同佔住兩個'+axis+'。',x.name+'與'+y.name+'的候選格都只在第 '+keys.map(k=>k+1).join('、')+' '+axis+'。兩隻松鼠必須分別使用這兩'+axis+'，所以這兩'+axis+'其他色塊的 '+targets.length+' 個候選格可以排除。',targets);
+      }
+    }
+    for(const g of groups)if(g.cells.length>1){const targets=free.filter(i=>!g.cells.includes(i)&&g.cells.every(j=>touches(i,j,n,regions)));add('common-exclusion',3,g.all,'比較'+g.name+'每種放法會影響哪些格子，尋找共同被排除的位置。',g.name+'不論選哪一個候選格，都會因同行、同列、同色或相鄰規則，排除同一批 '+targets.length+' 個格子。這些格子不需要猜測就可以先打叉。',targets);}
+    return {board:b,moves};
+  }
+  function analyze(p,state={},options={}){
+    const cats=[...(state.cats||[])],marks=[...(state.marks||[])],base={n:p.n,regions:p.regions},d=deductions(base,cats,marks),{n,groups}=d.board;
+    // Check notes before trusting deductions based on them. The saved answer is
+    // never consulted: the solver verifies the visible cat constraints afresh.
+    let baseline=null;
+    if(marks.length){
+      baseline=E.solve({...base,fixed:cats},{limit:2,maxNodes:100000,timeout:250});
+      if(baseline.complete&&baseline.solutions.length===1){const answer=baseline.solutions[0],bad=marks.filter(i=>answer[row(i,n)]===col(i,n));if(bad.length){const recent=state.recent?.cells||[],chosen=bad.find(i=>recent.includes(i))??bad[0],r=row(chosen,n),targets=marks.filter(i=>row(i,n)===r),scope=Array.from({length:n},(_,c)=>r*n+c);return {moves:[{kind:'repair',rank:0,scope,targets,cat:null,intro:'先回頭檢查第 '+(r+1)+' 行的手動叉號，目前標記會排除必要的位置。',detail:'只保留已放松鼠時，題目仍有唯一解；但第 '+(r+1)+' 行的手動叉號包含必須保留的位置。請先撤回這一行的手動標記，再繼續推理。這不代表已放的松鼠有錯。'}],baseline};}}
+    }
+    const empty=groups.find(g=>!g.cells.length);
+    if(empty){const targets=marks.filter(i=>empty.all.includes(i)&&!d.board.banned.has(i));return {moves:[{kind:'repair',rank:0,scope:empty.all,targets,cat:null,intro:'先檢查'+empty.name+'：目前已沒有可用格。',detail:empty.name+'必須有一隻松鼠，但目前所有位置都被規則或手動叉號排除。先撤回這個範圍的手動叉號，檢查是否劃過頭。'}],baseline};}
+    if(state.auto===false){const targets=[...d.board.banned].filter(i=>!marks.includes(i));if(targets.length)d.moves.push({kind:'placed-exclusion',rank:2,scope:cats,targets,cat:null,intro:'檢查已放松鼠的行、列、色塊與斜角，還有哪些格子沒有排除？',detail:'已放松鼠已經確定排除 '+targets.length+' 個尚未標記的格子。這些位置與松鼠同行、同列、同色或相鄰，可以直接打叉。'});}
+    const recent=state.recent?.cells||[];
+    const score=m=>m.rank*100-(m.scope.some(i=>recent.includes(i))?15:0)+(m.targets.length?Math.min(m.targets.length,40)/10:0);
+    d.moves.sort((a,b)=>score(a)-score(b));
+    if(!d.moves.length&&options.allowSearch!==false){
+      const smallest=groups.filter(g=>g.type==='row'&&g.cells.length>1).sort((a,b)=>a.cells.length-b.cells.length)[0];
+      if(smallest)for(const i of smallest.cells){const trial=E.solve({...base,fixed:[...cats,i],blocked:marks},{limit:1,maxNodes:20000,timeout:80});if(trial.complete&&!trial.solutions.length){d.moves.push({kind:'trial',rank:4,scope:smallest.all,targets:[i],cat:null,intro:'直接規則暫時沒有新進展，可以從'+smallest.name+'的少數候選格做試探排除。',detail:'測試'+smallest.name+'的一個候選位置後，已完整檢查並確認無法完成盤面，因此這個位置可以排除。這一步使用搜尋驗證，並非單靠直接規則。'});break;}}
+    }
+    if(!d.moves.length)d.moves.push({kind:'strategy',rank:4,scope:[],targets:[],cat:null,intro:'目前沒有找到可靠的單步排除，可以提高提示等級，或回查最近的手動標記。',detail:'這個局面需要更深入的試探；在本次搜尋範圍內尚未找到能確定套用的一步。最高級提示可另外搜尋並揭示一隻尚未放置的松鼠。'});
+    return {moves:d.moves,baseline};
+  }
+  function reveal(p,state,analysis){
+    const cats=state.cats||[],cached=analysis?.baseline,answer=cached?.complete&&cached.solutions.length===1?cached:E.solve({n:p.n,regions:p.regions,fixed:cats},{limit:2,maxNodes:500000,timeout:700});
+    if(!answer.complete||answer.solutions.length!==1)return null;
+    const remaining=answer.solutions[0].flatMap((c,r)=>cats.includes(r*p.n+c)?[]:[r*p.n+c]),notes=new Set(state.marks||[]),deduced=analysis?.moves.find(m=>m.cat!==null)?.cat;
+    const target=remaining.find(i=>notes.has(i))??(remaining.includes(deduced)?deduced:remaining.sort((a,b)=>{
+      const free=board(p,cats,state.marks||[]).free;
+      return free.filter(i=>row(i,p.n)===row(a,p.n)).length-free.filter(i=>row(i,p.n)===row(b,p.n)).length;
+    })[0]);
+    return target===undefined?null:{cat:target,text:'第 '+(row(target,p.n)+1)+' 行、第 '+(col(target,p.n)+1)+' 列（色塊 '+letters[p.regions[target]]+'）可以放一隻松鼠。'+(notes.has(target)?'這格目前有手動叉號，放松鼠時會一起移除。':'這個位置已用完整搜尋確認。')};
+  }
+  function explainPlacement(p,cats,i){
+    const n=p.n,r=row(i,n),c=col(i,n),g=p.regions[i];
+    if(cats.some(j=>row(j,n)===r))return '同一行已經有松鼠，每行只能一隻。';
+    if(cats.some(j=>col(j,n)===c))return '同一列已經有松鼠，每列只能一隻。';
+    if(cats.some(j=>p.regions[j]===g))return '這個色塊已經有松鼠，每個色塊只能一隻。';
+    if(cats.some(j=>Math.abs(row(j,n)-r)<=1&&Math.abs(col(j,n)-c)<=1))return '這個位置與另一隻松鼠相鄰，斜角也不行。';
+    return '這格暫時沒有直接衝突，但放在這裡會讓後續盤面無解。可以先打叉，再比較其他候選位置。';
+  }
+  function grade(p){
+    const cats=[],marks=[];let rank=1,steps=0;
+    while(cats.length<p.n&&steps++<p.n*p.n*2){const {moves}=deductions(p,cats,marks);moves.sort((a,b)=>a.rank-b.rank);const m=moves[0];if(!m)return {id:'advanced',label:'進階試探',rank:4,steps};rank=Math.max(rank,m.rank);if(m.cat!==null)cats.push(m.cat);else marks.push(...m.targets.filter(i=>!marks.includes(i)));}
+    return cats.length!==p.n?{id:'advanced',label:'進階試探',rank:4,steps}:{id:rank===1?'basic':'cross',label:rank===1?'直接排除':'交叉推理',rank,steps};
+  }
+  const api={analyze,deductions,reveal,grade,explainPlacement};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.CatLogic=api;
+})(typeof globalThis!=='undefined'?globalThis:this);
+
+</script>
+<script>
+(function(root){
+  'use strict';
+  // One pointer owns a stroke. All changes are a single undo transaction.
+  class BoardGesture{
+    constructor(board,options){
+      this.board=board;this.o=options;this.active=null;this.timer=null;
+      board.addEventListener('pointerdown',e=>this.down(e));
+      board.addEventListener('pointermove',e=>this.move(e));
+      board.addEventListener('pointerup',e=>this.up(e));
+      board.addEventListener('pointercancel',e=>{if(this.active?.id===e.pointerId)this.cancel();});
+      board.addEventListener('lostpointercapture',e=>{if(this.active?.id===e.pointerId)this.cancel();});
+      board.addEventListener('contextmenu',e=>e.preventDefault());
+      // Pointer actions are handled above. Native keyboard clicks still work.
+      board.addEventListener('click',e=>{if(e.detail!==0){e.preventDefault();return;}const cell=e.target.closest('[data-i]');if(cell&&board.contains(cell))this.keyboard(Number(cell.dataset.i));});
+      board.addEventListener('keydown',e=>this.key(e));
+      this.blur=()=>this.cancel();if(typeof window!=='undefined')window.addEventListener('blur',this.blur);
+    }
+    point(e){const r=this.board.getBoundingClientRect(),n=this.o.size();return {x:(e.clientX-r.left)/r.width*n,y:(e.clientY-r.top)/r.height*n};}
+    index(p){const n=this.o.size();return p.x>=0&&p.y>=0&&p.x<n&&p.y<n?Math.floor(p.y)*n+Math.floor(p.x):-1;}
+    down(e){
+      if(this.active||e.isPrimary===false||(e.button!==0&&e.button!==2)||!this.o.enabled())return;
+      const start=this.point(e),i=this.index(start);if(i<0)return;
+      e.preventDefault();
+      const tool=this.o.tool(),operation=e.button===2||e.shiftKey?'mark':tool;
+      this.active={id:e.pointerId,start,last:start,origin:i,operation,paint:null,visited:new Set(),begun:false,moved:false,axis:null,straight:this.o.straight?.()===true};
+      this.board.setPointerCapture(e.pointerId);
+      if(operation==='cat'){
+        if(e.pointerType==='touch'||e.pointerType==='pen')this.timer=setTimeout(()=>{this.timer=null;if(this.active?.id===e.pointerId&&!this.active.moved){this.active.operation='mark';this.visit(i);}},380);
+      }else this.visit(i);
+    }
+    visit(i){
+      const a=this.active;if(!a||i<0||a.visited.has(i))return;
+      // Cats and rule-derived marks are protected by the model's eligibility.
+      const eligible=this.o.eligible(i,a.operation);if(!eligible)return;
+      if(a.paint===null)a.paint=a.operation==='mark'?!this.o.marked(i):true;
+      a.visited.add(i);
+      if(!this.o.wouldChange(i,a.operation,a.paint))return;
+      if(!a.begun){this.o.begin();a.begun=true;}
+      this.o.apply(i,a.operation,a.paint);
+    }
+    segment(from,to){
+      const n=this.o.size(),a=this.active;
+      if(a.straight&&(a.operation==='mark'||a.operation==='erase')){
+        if(!a.axis&&Math.max(Math.abs(to.x-a.start.x),Math.abs(to.y-a.start.y))>.4)a.axis=Math.abs(to.x-a.start.x)>=Math.abs(to.y-a.start.y)?'row':'column';
+        if(!a.axis)return;
+        if(a.axis==='row'){from={x:from.x,y:Math.floor(a.start.y)+.5};to={x:to.x,y:Math.floor(a.start.y)+.5};}
+        if(a.axis==='column'){from={x:Math.floor(a.start.x)+.5,y:from.y};to={x:Math.floor(a.start.x)+.5,y:to.y};}
+      }
+      const count=Math.max(1,Math.ceil(Math.hypot(to.x-from.x,to.y-from.y)*5));
+      // A very long off-board move is clipped before sampling, keeping work
+      // bounded and avoiding holes when events jump across multiple cells.
+      let low=0,high=1;const dx=to.x-from.x,dy=to.y-from.y;
+      for(const [p,q] of [[-dx,from.x],[dx,n-from.x],[-dy,from.y],[dy,n-from.y]]){if(p===0){if(q<0)return;}else{const t=q/p;if(p<0)low=Math.max(low,t);else high=Math.min(high,t);}}
+      if(low>high)return;
+      const steps=Math.min(n*12,Math.max(1,Math.ceil(count*(high-low))));
+      for(let k=0;k<=steps;k++){const t=low+(high-low)*k/steps;this.visit(this.index({x:from.x+dx*t,y:from.y+dy*t}));}
+    }
+    move(e){
+      const a=this.active;if(!a||a.id!==e.pointerId)return;e.preventDefault();
+      const point=this.point(e),r=this.board.getBoundingClientRect(),n=this.o.size();
+      const wasMoved=a.moved;
+      if(Math.hypot((point.x-a.start.x)*r.width/n,(point.y-a.start.y)*r.height/n)>8){a.moved=true;this.clearTimer();}
+      if(a.operation!=='cat'&&a.moved)this.segment(wasMoved?a.last:a.start,point);
+      a.last=point;
+    }
+    up(e){
+      const a=this.active;if(!a||a.id!==e.pointerId)return;
+      this.move(e);this.clearTimer();
+      if(a.operation==='cat'&&!a.moved&&this.index(this.point(e))===a.origin)this.o.tap(a.origin);
+      const begun=a.begun;this.active=null;
+      try{this.board.releasePointerCapture(e.pointerId);}catch{}
+      if(begun)this.o.commit();
+    }
+    clearTimer(){if(this.timer!==null){clearTimeout(this.timer);this.timer=null;}}
+    cancel(){
+      const a=this.active;this.clearTimer();this.active=null;
+      if(a){try{this.board.releasePointerCapture(a.id);}catch{}if(a.begun)this.o.rollback();}
+    }
+    keyboard(i,operation=this.o.tool()){
+      if(!this.o.enabled())return;
+      if(operation==='cat'){this.o.tap(i);return;}
+      if(!this.o.eligible(i,operation))return;
+      const paint=operation==='mark'?!this.o.marked(i):true;
+      if(!this.o.wouldChange(i,operation,paint))return;
+      this.o.begin();this.o.apply(i,operation,paint);this.o.commit();
+    }
+    key(e){
+      const cell=e.target.closest('[data-i]');if(!cell||!this.board.contains(cell)||e.altKey)return;
+      if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();this.cancel();if(e.shiftKey)this.o.redo?.();else this.o.undo?.();return;}
+      const i=Number(cell.dataset.i),n=this.o.size(),delta={ArrowLeft:-1,ArrowRight:1,ArrowUp:-n,ArrowDown:n}[e.key];
+      if(delta!==undefined){e.preventDefault();const next=i+delta;if(next>=0&&next<n*n&&(Math.abs(delta)!==1||Math.floor(next/n)===Math.floor(i/n)))this.board.querySelector('[data-i="'+next+'"]').focus();return;}
+      if(e.key.toLowerCase()==='x'||e.key==='Delete'||e.key==='Backspace'){e.preventDefault();this.keyboard(i,e.key.toLowerCase()==='x'?'mark':'erase');}
+      if(e.key==='Escape'){e.preventDefault();this.cancel();}
+    }
+  }
+  if(typeof module!=='undefined'&&module.exports)module.exports=BoardGesture;root.BoardGesture=BoardGesture;
+})(typeof globalThis!=='undefined'?globalThis:this);
+
+</script>
+<script>
+(function(root){
+  'use strict';
+  const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),median=a=>[...a].sort((x,y)=>x-y)[Math.floor(a.length/2)];
+  function check(p){if(!p||!Number.isInteger(p.width)||!Number.isInteger(p.height)||p.width<1||p.height<1||!p.data||p.data.length!==p.width*p.height*4)throw Error('圖片資料不完整。');}
+  function lab(rgb){const [r,g,b]=rgb.map(x=>{x/=255;return x>.04045?((x+.055)/1.055)**2.4:x/12.92;}),f=x=>x>.008856?Math.cbrt(x):7.787*x+16/116,x=f((r*.4124564+g*.3575761+b*.1804375)/.95047),y=f(r*.2126729+g*.7151522+b*.072175),z=f((r*.0193339+g*.119192+b*.9503041)/1.08883);return [116*y-16,500*(x-y),200*(y-z)];}
+  const distance=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2]);
+  function bands(counts,threshold,gap){const out=[];let start=-1,last=-1;for(let i=0;i<counts.length;i++)if(counts[i]>=threshold){if(start<0)start=i;else if(i-last>gap){out.push([start,last+1]);start=i;}last=i;}if(start>=0)out.push([start,last+1]);return out;}
+  function detectBounds(p){
+    check(p);const {width:w,height:h,data}=p,rows=new Uint32Array(h),mask=new Uint8Array(w*h);let best=null;
+    for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4,max=Math.max(data[i],data[i+1],data[i+2]),min=Math.min(data[i],data[i+1],data[i+2]);if(data[i+3]>128&&max-min>=16&&max>=45&&(max-min)/max>=.085){mask[y*w+x]=1;rows[y]++;}}
+    for(const [top,bottom] of bands(rows,w*.26,Math.max(3,Math.round(w*.025)))){if(bottom-top<w*.22)continue;const columns=new Uint32Array(w);for(let y=top;y<bottom;y++)for(let x=0;x<w;x++)columns[x]+=mask[y*w+x];for(const [left,right] of bands(columns,(bottom-top)*.28,Math.max(3,Math.round(w*.025)))){const width=right-left,height=bottom-top,ratio=width/height;if(width<w*.4||ratio<.65||ratio>1.45)continue;const score=width*height*(1-Math.abs(1-ratio)*.4);if(!best||score>best.score)best={x:left,y:top,width,height,score};}}
+    if(best){delete best.score;return {...best,detected:true};}const side=Math.min(w,h)*.9;return {x:(w-side)/2,y:(h-side)/2,width:side,height:side,detected:false};
+  }
+  function sample(p,x,y,w,h){const samples=[],buckets=new Map();for(let sy=0;sy<7;sy++)for(let sx=0;sx<7;sx++){if(sx>=2&&sx<=4&&sy>=2&&sy<=4)continue;const px=clamp(Math.floor(x+w*(.19+sx*.62/6)),0,p.width-1),py=clamp(Math.floor(y+h*(.19+sy*.62/6)),0,p.height-1),i=(py*p.width+px)*4;if(p.data[i+3]<128)continue;const rgb=[p.data[i],p.data[i+1],p.data[i+2]],key=rgb.map(v=>v>>4).join(',');samples.push(rgb);if(!buckets.has(key))buckets.set(key,[]);buckets.get(key).push(rgb);}if(!samples.length)return {rgb:[255,255,255],purity:0};const dominant=[...buckets.values()].sort((a,b)=>b.length-a.length)[0],center=lab([0,1,2].map(k=>median(dominant.map(v=>v[k])))),close=samples.filter(v=>distance(lab(v),center)<8),bg=close.length?close:dominant;return {rgb:[0,1,2].map(k=>median(bg.map(v=>v[k]))),purity:close.length/samples.length};}
+  function recognize(p,{n,crop,tolerance=12}={}){
+    check(p);if(!Number.isInteger(n)||n<4||n>12)throw Error('請選擇 4–12 格的棋盤。');if(!crop||![crop.x,crop.y,crop.width,crop.height].every(Number.isFinite)||crop.x<0||crop.y<0||crop.width<n*6||crop.height<n*6||crop.x+crop.width>p.width+.01||crop.y+crop.height>p.height+.01)throw Error('請調整框選範圍；每格至少需要 6 個像素。');
+    tolerance=clamp(Number(tolerance)||12,4,30);const groups=[],regions=[],uncertain=[];
+    for(let r=0;r<n;r++)for(let c=0;c<n;c++){const s=sample(p,crop.x+c*crop.width/n,crop.y+r*crop.height/n,crop.width/n,crop.height/n),value=lab(s.rgb);let g=-1,best=Infinity;groups.forEach((v,i)=>{const d=distance(value,v.lab);if(d<best){best=d;g=i;}});if(best>tolerance){g=groups.length;groups.push({rgb:s.rgb,lab:value,count:0});}const group=groups[g];group.rgb=group.rgb.map((v,k)=>(v*group.count+s.rgb[k])/(group.count+1));group.lab=lab(group.rgb);group.count++;regions.push(g);if(s.purity<.55||(Math.max(...s.rgb)-Math.min(...s.rgb)<12&&Math.max(...s.rgb)>238))uncertain.push(r*n+c);}
+    return {n,regions,colors:groups.map(g=>'#'+g.rgb.map(v=>clamp(Math.round(v),0,255).toString(16).padStart(2,'0')).join('')),colorCount:groups.length,uncertain};
+  }
+  function guessSize(p,{crop=detectBounds(p),tolerance=12}={}){
+    check(p);const candidates=[];
+    const white=(x,y)=>{x=clamp(Math.floor(x),0,p.width-1);y=clamp(Math.floor(y),0,p.height-1);const i=(y*p.width+x)*4,r=p.data[i],g=p.data[i+1],b=p.data[i+2];return Math.min(r,g,b)>234&&Math.max(r,g,b)-Math.min(r,g,b)<25?1:0;};
+    for(let n=4;n<=12;n++){
+      if(crop.width/n<6||crop.height/n<6)continue;
+      const result=recognize(p,{n,crop,tolerance});let seam=0,total=0;
+      for(let line=1;line<n;line++)for(let k=0;k<n;k++){
+        const x=crop.x+crop.width*line/n,y=crop.y+crop.height*(k+.5)/n;
+        seam+=Math.max(white(x-1,y),white(x,y),white(x+1,y));total++;
+        const xx=crop.x+crop.width*(k+.5)/n,yy=crop.y+crop.height*line/n;
+        seam+=Math.max(white(xx,yy-1),white(xx,yy),white(xx,yy+1));total++;
+      }
+      seam/=Math.max(1,total);
+      const colorFit=1-Math.min(1,Math.abs(result.colorCount-n)/n),purity=1-result.uncertain.length/(n*n),score=seam*4+colorFit*3+purity*.4;
+      candidates.push({n,score,colorCount:result.colorCount,seam});
+    }
+    candidates.sort((a,b)=>b.score-a.score);
+    if(!candidates.length)return null;
+    const best=candidates[0],gap=best.score-(candidates[1]?.score||0);
+    return {n:best.n,confidence:gap>.45&&best.colorCount===best.n?'high':'low',candidates};
+  }
+  const api={detectBounds,recognize,guessSize};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.BoardImage=api;
+})(typeof globalThis!=='undefined'?globalThis:this);
+
+</script>
+<script>
+(function(root){
+  'use strict';const $=id=>document.getElementById(id),letters='ABCDEFGHIJKL',clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+  class ImageImporter{
+    constructor({onImport,getSize,palette}){
+      Object.assign(this,{onImport,getSize,palette,revision:0});this.dialog=$('image-import-dialog');this.canvas=$('import-canvas');
+      $('image-import').onclick=()=>this.open();$('import-choose').onclick=()=>$('import-file').click();$('import-file').onchange=()=>{const file=$('import-file').files[0];if(file)this.loadFile(file);};$('import-close').onclick=()=>this.dialog.close();this.dialog.addEventListener('close',()=>this.dispose());
+      $('import-size').onchange=()=>{this.invalidate();this.draw();};$('import-tolerance').oninput=()=>{$('import-tolerance-value').textContent=$('import-tolerance').value;this.invalidate();};$('import-auto-crop').onclick=()=>{if(this.pixels){this.crop=BoardImage.detectBounds(this.pixels);this.invalidate();this.fields();this.draw();}};
+      $('import-guess-size').onclick=()=>this.guessSize();
+      $('import-review-next').onclick=()=>{const queue=this.reviewQueue();if(!queue.length)return;this.reviewCell=queue[(queue.indexOf(this.reviewCell)+1)%queue.length];this.renderQueue(true);};
+      $('import-review-ack').onclick=()=>{if(!this.draft||this.draft.regions[this.reviewCell]<0)return;this.draft.uncertain=this.draft.uncertain.filter(i=>i!==this.reviewCell);$('import-confirmed').checked=false;this.renderReview();};
+      for(const key of ['x','y','width','height'])$('import-crop-'+key).onchange=()=>this.changeCrop();
+      this.canvas.onpointerdown=e=>{if(!this.pixels||e.button!==0)return;e.preventDefault();this.drag={...this.point(e),id:e.pointerId};this.canvas.setPointerCapture(e.pointerId);this.invalidate();};
+      this.canvas.onpointermove=e=>this.move(e);this.canvas.onpointerup=e=>this.end(e);this.canvas.onpointercancel=e=>this.end(e);
+      $('import-recognize').onclick=()=>this.recognize();$('import-confirmed').onchange=()=>this.updateAccept();$('import-accept').onclick=()=>this.accept();
+    }
+    status(text,kind=''){$('import-status').textContent=text;$('import-status').className='notice '+kind;}
+    open(){$('import-size').value=this.getSize();$('import-file').value='';$('import-tolerance').value=12;$('import-tolerance-value').textContent='12';this.status('選擇 PNG、JPG 或 WebP 截圖。圖片只在你的裝置處理。');this.dialog.showModal();$('import-file').click();}
+    dispose(){this.revision++;this.pixels=null;this.source=null;this.crop=null;this.draft=null;this.drag=null;this.canvas.width=1;this.canvas.height=1;$('import-reference').width=1;$('import-reference').height=1;$('import-cell-source').width=1;$('import-cell-source').height=1;$('import-review-queue').hidden=true;$('import-size-guess').textContent='';$('import-file').value='';$('import-filename').textContent='';$('import-workspace').hidden=true;$('import-review').hidden=true;$('import-confirmed').checked=false;$('import-accept').disabled=true;}
+    async loadFile(file){
+      const revision=++this.revision;this.pixels=null;this.draft=null;$('import-workspace').hidden=true;$('import-review').hidden=true;$('import-confirmed').checked=false;this.updateAccept();
+      if(!/\.(png|jpe?g|webp)$/i.test(file.name)||file.type&&!['image/png','image/jpeg','image/webp'].includes(file.type)){this.status('請選擇 PNG、JPG 或 WebP 圖片；HEIC 請先轉檔。','error');return;}if(file.size>20*1024*1024){this.status('圖片超過 20 MB，請先縮小或裁切。','error');return;}
+      this.status('正在讀取圖片…');const url=URL.createObjectURL(file);
+      try{const image=new Image();await new Promise((resolve,reject)=>{image.onload=resolve;image.onerror=()=>reject(Error('圖片讀取失敗，請換一張 PNG 截圖。'));image.src=url;});if(revision!==this.revision)return;if(!image.naturalWidth||image.naturalWidth*image.naturalHeight>40000000)throw Error('圖片尺寸過大，請先裁切或縮小。');const scale=Math.min(1,1400/Math.max(image.naturalWidth,image.naturalHeight)),canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(image.naturalWidth*scale));canvas.height=Math.max(1,Math.round(image.naturalHeight*scale));const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(image,0,0,canvas.width,canvas.height);this.source=canvas;this.pixels=ctx.getImageData(0,0,canvas.width,canvas.height);this.crop=BoardImage.detectBounds(this.pixels);this.canvas.width=canvas.width;this.canvas.height=canvas.height;$('import-filename').textContent=file.name;$('import-workspace').hidden=false;$('import-recognize').disabled=false;this.fields();this.guessSize();this.draw();this.status(this.crop.detected?'已自動框選。請核對範圍與格數，再按「辨識色塊」。':'請拖曳綠框選出棋盤，或調整百分比，再核對格數。');}catch(error){if(revision===this.revision)this.status(error.message,'error');}finally{URL.revokeObjectURL(url);}
+    }
+    invalidate(){this.draft=null;$('import-review').hidden=true;$('import-confirmed').checked=false;this.updateAccept();this.status('設定已變更，請按「辨識色塊」更新預覽。');}
+    guessSize(){
+      if(!this.pixels||!this.crop)return;
+      const guess=BoardImage.guessSize(this.pixels,{crop:this.crop,tolerance:Number($('import-tolerance').value)||12});
+      if(!guess){$('import-size-guess').textContent='圖片太小，請手動核對格數。';return;}
+      this.invalidate();$('import-size').value=guess.n;$('import-size-guess').textContent=(guess.confidence==='high'?'建議 ':'可能是 ')+guess.n+' × '+guess.n+'。這是自動猜測，仍請對照原圖確認。';this.draw();
+    }
+    reviewQueue(){return this.draft?[...new Set([...this.draft.uncertain,...this.draft.regions.flatMap((g,i)=>g<0?[i]:[])])].sort((a,b)=>a-b):[];}
+    renderQueue(focus=false){
+      const queue=this.reviewQueue();$('import-review-queue').hidden=!queue.length;
+      if(!queue.length)return;
+      if(!queue.includes(this.reviewCell))this.reviewCell=queue[0];
+      const i=this.reviewCell,n=this.draft.n,r=Math.floor(i/n),c=i%n,g=this.draft.regions[i];
+      $('import-review-cell').textContent='第 '+(r+1)+' 行、第 '+(c+1)+' 列 · 原圖放大';$('import-review-progress').textContent='還有 '+queue.length+' 格待核對。目前辨識為 '+(g<0?'未指定':letters[g])+'。';$('import-review-ack').disabled=g<0;
+      const canvas=$('import-cell-source');canvas.width=140;canvas.height=140;
+      if(this.source&&this.crop)canvas.getContext('2d').drawImage(this.source,this.crop.x+c*this.crop.width/n,this.crop.y+r*this.crop.height/n,this.crop.width/n,this.crop.height/n,0,0,140,140);
+      const board=$('import-preview');for(let k=0;k<board.children.length;k++)board.children[k].classList.toggle('reviewing',k===i);
+      if(focus)board.children[i]?.focus({preventScroll:true});
+    }
+    fields(){if(this.crop)for(const key of ['x','y','width','height'])$('import-crop-'+key).value=(this.crop[key]/(key==='x'||key==='width'?this.pixels.width:this.pixels.height)*100).toFixed(2);}
+    changeCrop(){if(!this.pixels)return;const {width:w,height:h}=this.pixels,num=key=>Number($('import-crop-'+key).value)||0,x=clamp(num('x')/100*w,0,w-1),y=clamp(num('y')/100*h,0,h-1);this.crop={x,y,width:clamp(num('width')/100*w,1,w-x),height:clamp(num('height')/100*h,1,h-y)};this.invalidate();this.fields();this.draw();}
+    point(e){const r=this.canvas.getBoundingClientRect();return {x:clamp((e.clientX-r.left)/r.width*this.pixels.width,0,this.pixels.width),y:clamp((e.clientY-r.top)/r.height*this.pixels.height,0,this.pixels.height)};}
+    move(e){if(!this.drag||e.pointerId!==this.drag.id)return;const p=this.point(e),s=this.drag;this.crop={x:Math.min(s.x,p.x),y:Math.min(s.y,p.y),width:Math.abs(s.x-p.x),height:Math.abs(s.y-p.y)};this.fields();this.draw();}
+    end(e){if(!this.drag||e.pointerId!==this.drag.id)return;this.move(e);this.drag=null;try{this.canvas.releasePointerCapture(e.pointerId);}catch{}}
+    draw(){if(!this.source||!this.crop)return;const ctx=this.canvas.getContext('2d'),{width:w,height:h}=this.pixels,{x,y,width,height}=this.crop,n=Number($('import-size').value);ctx.clearRect(0,0,w,h);ctx.drawImage(this.source,0,0);ctx.fillStyle='rgba(19,39,33,.5)';ctx.fillRect(0,0,w,y);ctx.fillRect(0,y+height,w,h-y-height);ctx.fillRect(0,y,x,height);ctx.fillRect(x+width,y,w-x-width,height);ctx.lineWidth=Math.max(1,w/1000);ctx.strokeStyle='#fff';ctx.beginPath();for(let i=1;i<n;i++){ctx.moveTo(x+width*i/n,y);ctx.lineTo(x+width*i/n,y+height);ctx.moveTo(x,y+height*i/n);ctx.lineTo(x+width,y+height*i/n);}ctx.stroke();ctx.strokeStyle='#38dfac';ctx.lineWidth=Math.max(2,w/300);ctx.strokeRect(x,y,width,height);}
+    recognize(){if(!this.pixels||!this.crop)return;try{const p=BoardImage.recognize(this.pixels,{n:Number($('import-size').value),crop:this.crop,tolerance:Number($('import-tolerance').value)});this.draft={n:p.n,regions:p.regions.map(g=>g<p.n?g:-1),colors:Array.from({length:p.n},(_,i)=>p.colors[i]||this.palette[i]),uncertain:[...p.uncertain],detectedColors:p.colorCount};this.selected=0;$('import-confirmed').checked=false;const canvas=$('import-reference'),scale=Math.min(600/this.crop.width,600/this.crop.height);canvas.width=Math.max(1,Math.round(this.crop.width*scale));canvas.height=Math.max(1,Math.round(this.crop.height*scale));canvas.getContext('2d').drawImage(this.source,this.crop.x,this.crop.y,this.crop.width,this.crop.height,0,0,canvas.width,canvas.height);$('import-review').hidden=false;this.renderPalette();this.renderReview();this.status(p.colorCount===p.n?'辨識完成。選字母再點預覽格子可以修正；請對照原圖確認。':'辨識顏色數與格數不同，請調整範圍或合併程度重新辨識，也可以手動修正。');}catch(error){this.status(error.message,'error');}}
+    renderPalette(){$('import-palette').replaceChildren();this.draft.colors.forEach((color,i)=>{const b=document.createElement('button');b.type='button';b.style.backgroundColor=color;b.textContent=letters[i];b.className=i===this.selected?'selected':'';b.setAttribute('aria-pressed',String(i===this.selected));b.onclick=()=>{this.selected=i;this.renderPalette();};$('import-palette').append(b);});}
+    renderReview(){const {n,regions,colors,uncertain}=this.draft,board=$('import-preview');board.replaceChildren();board.style.setProperty('--n',n);regions.forEach((g,i)=>{const b=document.createElement('button');b.type='button';b.className='cell'+(g<0||uncertain.includes(i)?' import-uncertain':'');b.style.backgroundColor=g<0?'#eef0e9':colors[g];b.textContent=g<0?'?':letters[g];b.setAttribute('aria-label','第 '+(Math.floor(i/n)+1)+' 行、第 '+(i%n+1)+' 列，'+(g<0?'待修正':'色塊 '+letters[g]));b.onclick=()=>{regions[i]=this.selected;this.draft.uncertain=this.draft.uncertain.filter(x=>x!==i);$('import-confirmed').checked=false;this.renderReview();};board.append(b);});$('import-review-summary').textContent='辨識到 '+this.draft.detectedColors+' 色；目前使用 '+new Set(regions.filter(x=>x>=0)).size+' / '+n+' 種色塊。虛線格請特別核對，問號格須指定顏色。';this.updateAccept();}
+    updateAccept(){const p=this.draft;this.renderQueue();$('import-accept').disabled=!(p&&p.regions.length===p.n*p.n&&p.regions.every(g=>Number.isInteger(g)&&g>=0&&g<p.n)&&new Set(p.regions).size===p.n&&this.reviewQueue().length===0&&$('import-confirmed').checked);}
+    accept(){this.updateAccept();if($('import-accept').disabled)return;this.onImport({n:this.draft.n,regions:[...this.draft.regions],colors:[...this.draft.colors]});this.dialog.close();}
+  }
+  root.ImageImporter=ImageImporter;
+})(typeof globalThis!=='undefined'?globalThis:this);
+
+</script>
+<script>
+window.CAT_LEVELS=[{"n":5,"id":"5-1","regions":[0,1,1,1,2,0,3,0,1,2,0,0,0,2,2,0,0,0,4,2,0,0,4,4,4],"solution":[3,1,4,0,2]},{"n":5,"id":"5-2","regions":[0,0,0,0,0,1,0,0,0,2,3,3,0,4,2,3,3,4,4,4,3,4,4,4,4],"solution":[2,0,4,1,3]},{"n":5,"id":"5-3","regions":[0,0,1,1,1,0,0,0,2,2,0,0,2,2,2,0,3,3,2,2,4,3,3,3,2],"solution":[3,1,4,2,0]},{"n":5,"id":"5-4","regions":[0,0,0,1,1,0,0,0,2,2,0,0,2,2,3,4,3,3,3,3,4,3,3,3,3],"solution":[4,1,3,0,2]},{"n":5,"id":"5-5","regions":[0,0,0,0,0,1,2,0,0,0,1,2,2,0,0,3,3,4,4,4,3,3,3,3,4],"solution":[3,0,2,4,1]},{"n":5,"id":"5-6","regions":[0,0,1,1,1,1,1,1,1,1,2,2,3,1,1,2,2,3,3,4,2,2,2,3,4],"solution":[1,3,0,2,4]},{"n":5,"id":"5-7","regions":[0,1,1,1,1,0,0,1,1,1,0,0,2,2,2,0,0,3,3,3,4,3,3,3,3],"solution":[3,1,4,2,0]},{"n":5,"id":"5-8","regions":[0,0,0,0,1,2,2,2,0,1,2,2,2,3,3,3,3,3,3,3,3,4,3,3,3],"solution":[2,4,0,3,1]},{"n":7,"id":"7-1","regions":[0,0,0,0,0,1,2,0,0,0,3,3,1,1,0,0,3,3,4,1,1,5,0,3,3,1,1,1,5,5,5,6,1,1,1,6,6,6,6,1,1,1,6,6,6,6,6,6,6],"solution":[6,1,4,2,0,5,3]},{"n":7,"id":"7-2","regions":[0,0,0,1,1,1,1,0,0,0,1,1,1,1,0,2,0,3,3,3,3,2,2,0,0,0,3,3,4,5,0,0,0,3,3,5,5,5,5,5,6,3,5,5,5,5,5,5,5],"solution":[2,4,1,6,0,5,3]},{"n":7,"id":"7-3","regions":[0,0,0,1,1,2,1,0,1,1,1,1,1,1,1,1,3,3,1,1,4,5,3,3,3,4,4,4,5,5,5,5,4,4,4,5,5,5,5,5,4,4,5,5,5,6,6,6,4],"solution":[5,0,4,2,6,1,3]},{"n":7,"id":"7-4","regions":[0,0,1,2,2,3,3,0,0,2,2,2,3,3,0,0,0,2,2,3,3,0,0,4,4,2,3,3,0,0,5,4,2,2,3,0,5,5,4,4,4,3,5,5,5,4,4,4,6],"solution":[2,4,0,5,3,1,6]},{"n":7,"id":"7-5","regions":[0,1,1,1,1,1,2,0,1,1,1,1,1,3,0,0,0,1,3,3,3,0,0,4,4,3,3,3,0,4,4,3,3,3,3,5,4,6,6,6,3,3,4,4,4,4,6,3,3],"solution":[6,3,1,5,2,0,4]},{"n":7,"id":"7-6","regions":[0,0,0,0,0,1,1,0,0,0,2,0,2,2,3,2,2,2,2,2,2,3,3,2,2,4,2,4,3,5,6,2,4,2,4,3,5,6,4,4,4,4,3,3,6,4,4,4,4],"solution":[6,4,0,3,1,5,2]},{"n":7,"id":"7-7","regions":[0,0,0,1,1,2,2,0,0,3,3,2,2,2,0,0,0,3,3,4,5,0,0,3,3,4,4,5,0,0,0,4,4,5,5,6,0,6,5,5,5,5,6,6,6,5,5,5,5],"solution":[3,5,0,2,4,6,1]},{"n":7,"id":"7-8","regions":[0,1,1,1,1,2,2,0,0,1,3,2,2,2,0,3,3,3,2,2,2,0,0,3,3,2,4,2,5,0,3,6,6,2,2,5,0,3,6,2,2,6,0,0,3,6,6,6,6],"solution":[4,6,2,5,0,3,1]},{"n":9,"id":"9-1","regions":[0,0,1,1,1,1,1,2,3,0,1,1,1,1,1,1,3,3,0,0,0,0,1,4,1,3,3,5,5,5,1,1,1,3,3,3,5,5,5,5,1,3,3,3,3,5,6,6,1,1,3,3,3,3,6,6,6,6,7,7,3,3,3,6,6,6,6,6,7,7,8,8,6,6,6,6,6,6,6,6,6],"solution":[7,0,5,3,1,6,4,8,2]},{"n":9,"id":"9-2","regions":[0,0,1,2,2,2,2,3,3,0,0,0,2,2,2,2,3,3,4,4,0,2,2,2,2,2,3,4,4,5,2,2,6,6,6,6,4,4,5,5,6,6,6,6,6,4,4,4,5,6,6,6,6,7,4,4,4,4,8,7,6,6,7,4,4,4,8,8,7,7,7,7,4,4,4,8,8,8,7,7,7],"solution":[2,0,8,4,6,3,1,7,5]},{"n":9,"id":"9-3","regions":[0,0,0,1,1,1,2,2,2,0,0,3,3,1,2,2,2,2,0,0,3,4,3,2,2,2,2,0,3,3,3,3,3,5,5,2,6,6,3,3,3,3,5,5,5,6,6,3,3,3,3,3,5,5,6,6,6,6,6,3,5,5,5,6,6,6,6,6,7,5,5,8,6,6,6,6,6,5,5,5,8],"solution":[4,6,3,0,2,7,1,5,8]},{"n":9,"id":"9-4","regions":[0,0,0,1,1,1,1,1,1,0,0,1,1,1,1,2,1,2,0,0,0,0,3,1,2,1,2,0,3,0,3,3,1,2,2,2,3,3,3,3,3,4,2,2,2,5,3,6,6,3,4,2,2,2,6,6,6,6,6,7,7,2,2,6,6,6,6,6,6,8,2,2,6,6,6,6,8,8,8,2,2],"solution":[7,1,8,3,5,0,6,2,4]},{"n":9,"id":"9-5","regions":[0,1,1,1,1,1,2,2,2,0,1,1,0,2,2,2,2,3,0,0,0,0,0,0,2,2,4,5,5,0,0,0,6,6,2,4,5,5,0,0,6,6,6,4,4,5,5,0,0,6,7,6,6,4,5,5,0,7,7,7,7,7,7,5,5,0,7,7,7,7,7,7,5,5,8,7,7,7,7,7,7],"solution":[1,8,6,3,7,4,0,5,2]},{"n":9,"id":"9-6","regions":[0,0,1,1,1,1,2,2,3,0,0,0,1,4,1,2,2,2,0,4,0,0,4,4,4,2,2,4,4,4,4,4,5,5,2,2,4,4,4,4,4,6,5,2,2,7,4,8,4,4,6,5,2,2,7,7,8,8,8,6,5,5,2,7,7,8,8,8,8,8,5,8,7,7,8,8,8,8,8,8,8],"solution":[8,3,0,6,2,7,5,1,4]},{"n":9,"id":"9-7","regions":[0,0,0,0,0,1,1,1,2,0,0,0,1,1,1,3,1,2,4,4,4,4,1,3,3,1,2,4,4,5,1,1,3,2,2,2,4,4,4,1,1,3,3,2,2,4,4,6,6,7,3,3,3,2,6,6,6,7,7,3,3,3,2,6,7,7,7,7,7,7,3,3,7,7,7,7,7,7,7,7,8],"solution":[1,5,0,2,7,3,6,4,8]},{"n":9,"id":"9-8","regions":[0,1,1,1,1,2,2,2,2,0,1,0,1,1,2,3,3,2,0,0,0,3,3,2,3,3,3,4,0,0,3,3,3,3,3,3,4,4,0,0,3,3,5,3,3,4,4,0,0,3,5,5,5,5,4,4,4,4,4,5,6,5,5,7,4,4,4,6,6,6,5,5,7,7,7,7,8,8,6,6,6],"solution":[3,5,2,7,1,8,6,0,4]}];
+
+</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),LETTERS='ABCDEFGHIJKLMNOP';
+const PALETTE=['#c79675','#ecd178','#b8d59e','#86c9c2','#9ccfe1','#9daed5','#b6a1d5','#e7a8ca','#df9e9e','#d7c9a7','#b9c8bf','#e5b581','#6fa8dc','#e8875a','#8cc56a','#c98bc9'];
+const levels=window.CAT_LEVELS,clone=x=>JSON.parse(JSON.stringify(x));
+const read=key=>{try{return JSON.parse(localStorage.getItem(key)||'null');}catch{return null;}};
+const write=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));}catch{}};
+let mode='play',game=null,gameTool='cat',gameStarted=Date.now(),gameAuto=new Set(),gameError=-1,hintKey='',hintStep=0;
+let solver={n:9,k:9,regions:Array(81).fill(-1),fixed:[],blocked:[],color:0,tool:'paint'},result=null,answerIndex=0;
+let gameGesture,solverGesture,imageImporter,worker=null,offlineTimer=null,toastTimer,task=0;
+let hintLevel=1,activeHint=null,hintAnalysis=null,lastMove=null,strokeCells=[],focused=false;
+const gradeCache=new Map(),grade=p=>{if(!gradeCache.has(p.id))gradeCache.set(p.id,CatLogic.grade(p));return gradeCache.get(p.id);};
+const pack=n=>levels.filter(p=>p.n===n),puzzle=()=>levels.find(p=>p.id===game.id);
+function notice(id,text,kind=''){$(id).textContent=text;$(id).className='notice '+kind;}
+function updateAddress(url){try{history.replaceState(null,'',url);return true;}catch{return false;}}
+function toast(text){$('toast').textContent=text;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,3400);}
+function timeText(t){return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');}
+function elapsed(){return game.elapsed+(!game.won&&game.lives>0?Math.floor((Date.now()-gameStarted)/1000):0);}
+function checkpoint(){if(game){game.elapsed=elapsed();gameStarted=Date.now();saveGame();}}
+function saveGame(){write(game.daily?'cat-district-daily2-'+game.daily:'cat-district-game-v2',game);}
+function saveSolver(){write('cat-district-editor-v1',solver);}
+function savePreferences(){write('cat-district-input-v1',{straight:$('straight-mark').checked,solverStraight:$('solver-straight').checked});}
+class StrokeHistory{
+  constructor(get,set,changed){this.get=get;this.set=set;this.changed=changed;this.past=[];this.future=[];this.before=null;}
+  reset(){this.past=[];this.future=[];this.before=null;}
+  begin(){this.before=clone(this.get());}
+  commit(){if(this.before&&JSON.stringify(this.before)!==JSON.stringify(this.get())){this.past.push(this.before);if(this.past.length>100)this.past.shift();this.future=[];}this.before=null;this.changed();}
+  rollback(){if(this.before){const prior=this.before;this.before=null;this.set(prior);this.changed();}}
+  undo(){if(!this.past.length)return;this.future.push(clone(this.get()));this.set(this.past.pop());this.changed();}
+  redo(){if(!this.future.length)return;this.past.push(clone(this.get()));this.set(this.future.pop());this.changed();}
+  change(fn){this.begin();fn();this.commit();}
+}
+const gameHistory=new StrokeHistory(()=>({cats:game.cats,marks:game.marks}),value=>Object.assign(game,value),()=>{clearHint();renderGame();saveGame();});
+const solverHistory=new StrokeHistory(()=>solver,value=>{solver=value;},()=>{clearResult();renderEditor();syncText();saveSolver();});
+function setMode(next,update=true){
+  gameGesture?.cancel();solverGesture?.cancel();mode=next==='solve'?'solve':'play';
+  if(mode==='solve')setFocus(false);
+  $('play-view').hidden=mode!=='play';$('solver-view').hidden=mode!=='solve';
+  for(const name of ['play','solve']){const button=$(name==='play'?'play-tab':'solver-tab');button.classList.toggle('active',mode===name);button.setAttribute('aria-pressed',String(mode===name));}
+  if(update){const url=new URL(location.href);url.search='';url.hash='';url.searchParams.set('mode',mode);if(mode==='play'&&game){if(game.daily)url.searchParams.set('daily',game.daily);else{url.searchParams.set('size',game.n);url.searchParams.set('level',pack(game.n).findIndex(p=>p.id===game.id)+1);}}updateAddress(url);}
+}
+function startGame(n,index=0,restore=null,options={}){
+  if($('game-end-dialog').open)$('game-end-dialog').close();
+  gameGesture?.cancel();checkpoint();const list=pack(n),safe=Number.isFinite(index)?Math.trunc(index):0,p=list[((safe%list.length)+list.length)%list.length];
+  const practice=(options.practice??restore?.practice??game?.practice??false)===true,daily=options.daily??null;
+  game={id:p.id,n,cats:[],marks:[],lives:3,hints:0,reveals:0,errors:0,elapsed:0,won:false,auto:true,practice,daily};
+  if(restore?.id===p.id&&Array.isArray(restore.cats)&&new Set(restore.cats).size===restore.cats.length&&restore.cats.every(i=>Number.isInteger(i)&&i>=0&&i<n*n&&p.solution[Math.floor(i/n)]===i%n)&&Array.isArray(restore.marks)&&restore.marks.every(i=>Number.isInteger(i)&&i>=0&&i<n*n)){
+    Object.assign(game,{cats:[...restore.cats],marks:[...new Set(restore.marks)],lives:practice?3:Math.max(0,Math.min(3,Number(restore.lives)||0)),hints:Number(restore.hints)||0,reveals:Number(restore.reveals)||0,errors:Number(restore.errors)||0,elapsed:Math.max(0,Number(restore.elapsed)||0),auto:restore.auto!==false});game.won=game.cats.length===n;
+  }
+  gameHistory.reset();hintKey='';hintStep=0;gameError=-1;gameStarted=Date.now();gameTool='cat';
+  hintLevel=1;$('hint-level').value=1;clearHint();lastMove=null;renderLevelChoices();
+  $('size-picker').querySelectorAll('button').forEach(b=>b.classList.toggle('selected',Number(b.dataset.size)===n));$('auto-mark').checked=game.auto;
+  renderGame();saveGame();notice('game-notice',game.won?'這一關已完成，可以繼續下一關或重新開始。':game.lives===0?'機會已用完，按棋盤下方「重新開始」再試一次。':game.practice?'練習模式：放錯不扣機會，會說明原因。':'');
+}
+function restartGame(){
+  if(!game)return;
+  const {n,id,auto,practice,daily}=game,index=pack(n).findIndex(p=>p.id===id);
+  // A retry is always a fresh game, never a restoration of the saved loss/win.
+  // startGame also cancels captures/long presses and clears both undo stacks.
+  startGame(n,index,null,{practice,daily});
+  game.auto=auto;$('auto-mark').checked=auto;renderGame();saveGame();setMode('play');
+  notice('game-notice',practice?'已重新開始練習，放錯不扣機會。':'已重新開始這一關：恢復三次機會，現在可以放松鼠。','success');
+  $('game-board').children[0]?.focus({preventScroll:true});
+}
+function ensureBoard(id,n){const board=$(id);board.style.setProperty('--n',n);if(board.children.length===n*n)return;board.replaceChildren();for(let i=0;i<n*n;i++){const button=document.createElement('button');button.type='button';button.dataset.i=i;button.tabIndex=i===0?0:-1;board.append(button);}}
+function renderGameCell(i){
+  const cell=$('game-board').children[i],p=puzzle(),cat=game.cats.includes(i),manual=game.marks.includes(i),auto=gameAuto.has(i);
+  const source=activeHint&&hintLevel===2&&activeHint.move.scope.includes(i),target=activeHint&&hintLevel===2&&activeHint.move.cat===null&&activeHint.move.targets.includes(i),reveal=activeHint&&hintLevel===3&&activeHint.reveal?.cat===i;
+  cell.style.backgroundColor=PALETTE[p.regions[i]];cell.className='cell'+(auto&&!manual?' auto':'')+(i===gameError?' error':'')+(source?' hint-source':'')+(target?' hint-target':'')+(reveal?' hint-reveal':'');
+  cell.innerHTML='<span class="letter">'+LETTERS[p.regions[i]]+'</span>'+(cat?Icon('cat','cat-glyph'):manual||auto?Icon('cross','cross-glyph'):'');
+  cell.setAttribute('aria-label','第 '+(Math.floor(i/game.n)+1)+' 行、第 '+(i%game.n+1)+' 列，色塊 '+LETTERS[p.regions[i]]+'，'+(cat?'有松鼠':manual?'手動叉號':auto?'規則自動排除':'空格')+(reveal?'，最高級提示的松鼠位置':target?'，提示建議調整的叉號':source?'，提示相關範圍':''));
+}
+function renderGame(){
+  if(!game)return;gameAuto=game.auto?CatEngine.excluded(game.n,puzzle().regions,game.cats):new Set();ensureBoard('game-board',game.n);for(let i=0;i<game.n*game.n;i++)renderGameCell(i);
+  $('game-category').textContent=game.n+' × '+game.n+' · '+grade(puzzle()).label;$('game-title').textContent=game.daily?'每日挑戰 · '+game.daily:'關卡 '+String(pack(game.n).findIndex(p=>p.id===game.id)+1).padStart(2,'0');
+  $('lives').innerHTML=game.practice?'練習 · 不扣機會':Array.from({length:3},(_,i)=>Icon('heart',i>=game.lives?'lost':'')).join('');$('lives').setAttribute('aria-label',game.practice?'練習模式，不扣機會':'剩餘 '+game.lives+' 次機會');$('game-time').textContent=timeText(elapsed());
+  $('game-progress').textContent=game.cats.length+' / '+game.n+' 隻松鼠';$('mark-count').textContent=game.marks.length+' 個叉 · '+game.hints+' 次提示';$('next-level').hidden=!game.won||!!game.daily;
+  $('play-mode').value=game.practice?'practice':'challenge';$('play-mode').disabled=!!game.daily;$('difficulty-filter').disabled=!!game.daily;
+  $('daily-toggle').textContent=game.daily?'回一般關卡':'每日挑戰';$('daily-date').textContent=game.daily?'每日同題 · '+game.daily+'（題庫輪替）':'每日同題 · '+today()+' · 台北時間';
+  $('game-reset').disabled=false;$('game-reset').classList.toggle('primary',!game.lives||game.won);
+  $('game-reset').textContent=game.won?'再玩一次這一關':!game.lives?'重新開始（恢復三次機會）':'重新開始這一關';
+  $('game-undo').disabled=!gameHistory.past.length||!game.lives||game.won;$('game-redo').disabled=!gameHistory.future.length||!game.lives||game.won;$('clear-game-marks').disabled=!game.marks.length||!game.lives||game.won;$('game-hint').disabled=!game.lives||game.won;
+  $('game-tools').querySelectorAll('button').forEach(b=>{b.classList.toggle('selected',b.dataset.tool===gameTool);b.setAttribute('aria-pressed',String(b.dataset.tool===gameTool));});
+  $('game-board').classList.toggle('mark-mode',gameTool==='mark');$('game-board').classList.toggle('erase-mode',gameTool==='erase');
+  $('tool-state').textContent=gameTool==='mark'?'打叉模式：從空格加叉、從叉號擦叉，一筆方向固定。':gameTool==='erase'?'擦叉模式：滑過只移除手動叉號，松鼠不受影響。':'放松鼠模式：輕點放松鼠；滑動不放松鼠，長按後可暫時打叉。';
+  $('game-hint').textContent=hintLevel===3?'揭曉一隻':hintLevel===2?'說明推理':'給我方向';document.querySelectorAll('#hint-seg button').forEach(b=>{b.classList.toggle('selected',Number(b.dataset.level)===hintLevel);b.setAttribute('aria-pressed',String(Number(b.dataset.level)===hintLevel));});
+}
+function gameTap(i){
+  if(!game.lives||game.won)return;gameError=-1;clearHint();lastMove={type:'cat',cells:[i]};
+  if(game.cats.includes(i)){gameHistory.change(()=>game.cats=game.cats.filter(x=>x!==i));notice('game-notice','已收回松鼠。');return;}
+  if(puzzle().solution[Math.floor(i/game.n)]!==i%game.n){checkpoint();if(!game.practice)game.lives--;game.errors++;gameError=i;renderGame();saveGame();notice('game-notice',CatLogic.explainPlacement(puzzle(),game.cats,i)+(game.practice?' 練習模式不扣機會。':game.lives?' 還有 '+game.lives+' 次機會。':' 三次機會已用完。'),'error');if(!game.lives)showEnd();return;}
+  gameHistory.change(()=>{game.cats.push(i);game.marks=game.marks.filter(x=>x!==i);});
+  finishPlacement();
+}
+function undoGame(){gameGesture.cancel();if(game.lives&&!game.won){gameHistory.undo();notice('game-notice','已復原整筆操作。');}}
+function redoGame(){gameGesture.cancel();if(game.lives&&!game.won){gameHistory.redo();notice('game-notice','已重做整筆操作。');}}
+function clearHint(){activeHint=null;hintAnalysis=null;$('hint-card').hidden=true;}
+function showGameHint(alternative=false){
+  if(!game.lives||game.won)return;gameGesture.cancel();
+  const key=JSON.stringify([game.id,game.cats,game.marks,game.auto]);
+  if(key!==hintKey||!hintAnalysis){hintKey=key;hintStep=0;hintAnalysis=CatLogic.analyze(puzzle(),{cats:game.cats,marks:game.marks,auto:game.auto,recent:lastMove});}
+  else if(alternative===true)hintStep++;
+  const move=hintAnalysis.moves[hintStep%hintAnalysis.moves.length],revealed=hintLevel===3?CatLogic.reveal(puzzle(),game,hintAnalysis):null;
+  activeHint={move,reveal:revealed};game.hints++;if(hintLevel===3&&revealed)game.reveals++;
+  $('hint-card').hidden=false;$('hint-badge').textContent=hintLevel===1?'方向提示':hintLevel===2?'推理提示':'揭曉答案';
+  $('hint-title').textContent=hintLevel===3?(revealed?'這裡可以放一隻松鼠':'本次尚未確認位置'):move.kind==='repair'?'先檢查叉號，再繼續推理':move.cat!==null?'已找到可以確定的位置':'目前可以採取的下一步';
+  $('hint-text').textContent=hintLevel===3?(revealed?.text||'本次搜尋未確認唯一位置，請先檢查盤面或改用「推理」提示。'):hintLevel===1?move.intro:move.detail;
+  const apply=hintLevel===3?!!revealed:hintLevel===2&&move.cat===null&&move.targets.length>0;
+  $('hint-apply').hidden=!apply;$('hint-apply').textContent=hintLevel===3?'放上這隻松鼠':move.kind==='repair'?'撤回這個範圍的叉號':'套用這步排除';
+  $('hint-more').hidden=hintLevel===3;$('hint-alternative').hidden=hintLevel===3||hintAnalysis.moves.length<2;
+  renderGame();saveGame();
+}
+function applyGameHint(){
+  if(!activeHint||!game.lives||game.won)return;
+  const current=activeHint,level=hintLevel;gameGesture.cancel();
+  if(level===3&&current.reveal){const i=current.reveal.cat;lastMove={type:'cat',cells:[i]};gameHistory.change(()=>{if(!game.cats.includes(i))game.cats.push(i);game.marks=game.marks.filter(x=>x!==i);});finishPlacement();}
+  else if(level===2&&current.move.cat===null){const m=current.move;lastMove={type:'mark',cells:m.targets};gameHistory.change(()=>{game.marks=m.kind==='repair'?game.marks.filter(i=>!m.targets.includes(i)):[...new Set([...game.marks,...m.targets])];});notice('game-notice',m.kind==='repair'?'已撤回這個範圍的叉號，可重新推理。':'已套用這一步排除，可按復原整筆還原。');}
+}
+function finishPlacement(){if(game.cats.length===game.n){checkpoint();game.won=true;renderGame();saveGame();notice('game-notice','完成了！用時 '+timeText(game.elapsed)+'。','success');showEnd();}else notice('game-notice','每隻松鼠都會排除同色、同行、同列及相鄰格。');}
+function showEnd(){
+  $('end-eyebrow').textContent=game.daily?'每日挑戰':game.practice?'練習模式':'挑戰模式';$('end-title').textContent=game.won?'每隻松鼠都找到自己的松林了！':'三次機會用完了';
+  $('end-summary').textContent=(game.won?'本關完成。':'可以立即重來，或切換練習模式慢慢推理。')+' 用時 '+timeText(game.elapsed)+'，錯誤 '+game.errors+' 次，提示 '+game.hints+' 次（揭示 '+game.reveals+' 次）。';
+  $('end-next').hidden=!game.won||!!game.daily;$('end-share').hidden=!game.daily||!game.won;
+  if(!$('game-end-dialog').open)$('game-end-dialog').showModal();
+}
+function setFocus(value){focused=!!value;document.body.classList.toggle('focus-mode',focused);$('focus-toggle').textContent=focused?'離開專注':'專注棋盤';$('focus-toggle').setAttribute('aria-pressed',String(focused));}
+function renderLevelChoices(){
+  const filter=$('difficulty-filter').value||'all',list=pack(game.n),select=$('level-select');select.replaceChildren();
+  let count=0;list.forEach((p,i)=>{const g=grade(p);if(filter!=='all'&&g.id!==filter)return;const o=document.createElement('option');o.value=i;o.textContent='第 '+String(i+1).padStart(2,'0')+' 關 · '+g.label;select.append(o);count++;});
+  select.disabled=!!game.daily||!count;if(!count){const o=document.createElement('option');o.textContent='這個尺寸目前沒有此難度';select.append(o);}
+  select.value=list.findIndex(p=>p.id===game.id);$('difficulty-note').textContent=count?'依直接排除、交叉推理與試探是否必要分級，棋盤大小不代表難度。':'可選其他尺寸或切回全部難度。';
+}
+function today(date=new Date()){const parts=new Intl.DateTimeFormat('en',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date),get=type=>parts.find(p=>p.type===type).value;return get('year')+'-'+get('month')+'-'+get('day');}
+function dailyPuzzle(date){let hash=2166136261;for(const c of date)hash=Math.imul(hash^c.charCodeAt(0),16777619)>>>0;return levels[hash%levels.length];}
+function startDaily(date=today()){
+  const parsed=new Date(date+'T00:00:00Z');if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||Number.isNaN(parsed.getTime())||parsed.toISOString().slice(0,10)!==date)date=today();
+  const p=dailyPuzzle(date),saved=read('cat-district-daily2-'+date);$('difficulty-filter').value='all';setMode('play',false);startGame(p.n,pack(p.n).indexOf(p),saved,{daily:date,practice:false});
+  const url=new URL(location.href);url.search='';url.hash='';url.searchParams.set('mode','play');url.searchParams.set('daily',date);updateAddress(url);
+}
+function leaveDaily(){const saved=read('cat-district-game-v2'),n=[5,7,9].includes(saved?.n)?saved.n:9,index=Math.max(0,pack(n).findIndex(p=>p.id===saved?.id));startGame(n,index,saved,{practice:saved?.practice===true});setMode('play');if(game.won||!game.lives)showEnd();}
+function nextGame(){const all=pack(game.n),filter=$('difficulty-filter').value||'all',matching=all.filter(p=>filter==='all'||grade(p).id===filter),choices=matching.length?matching:all,current=choices.findIndex(p=>p.id===game.id),next=choices[(current+1)%choices.length];startGame(game.n,all.indexOf(next));setMode('play');}
+async function shareDailyResult(){const text='松果森林每日挑戰 '+game.daily+'\n'+game.n+'×'+game.n+' · '+timeText(game.elapsed)+'\n提示 '+game.hints+' 次／揭示 '+game.reveals+' 次'+(location.protocol!=='file:'?'\n'+new URL('?mode=play&daily='+game.daily,location.href).href:'');try{await navigator.clipboard.writeText(text);toast('已複製成績，不包含松鼠位置。');}catch{toast('成績：'+timeText(game.elapsed)+'，提示 '+game.hints+' 次、揭示 '+game.reveals+' 次。');}}
+function validEditor(p){return p&&Number.isInteger(p.n)&&p.n>=4&&p.n<=12&&Array.isArray(p.regions)&&p.regions.length===p.n*p.n&&p.regions.every(x=>Number.isInteger(x)&&x>=-1&&x<16)&&(p.k===undefined||Number.isInteger(p.k)&&p.k>=p.n&&p.k<=16&&p.regions.every(x=>x<p.k))&&[p.fixed,p.blocked].every(a=>Array.isArray(a)&&new Set(a).size===a.length&&a.every(i=>Number.isInteger(i)&&i>=0&&i<p.n*p.n));}
+const colorCount=()=>Math.max(solver.n,Math.min(16,solver.k||Math.max(solver.n,...solver.regions.map(g=>g+1))));
+function editorColors(){const own=Array.isArray(solver.colors)&&solver.colors.every(x=>typeof x==='string'&&/^#[0-9a-f]{6}$/i.test(x))?solver.colors.slice(0,16):[];return own.concat(PALETTE.slice(own.length));}
+function renderEditorCell(i){
+  const cell=$('solver-board').children[i],g=solver.regions[i],fixed=solver.fixed.includes(i),mark=solver.blocked.includes(i),answer=result?.solutions[answerIndex],solved=answer&&answer[Math.floor(i/solver.n)]===i%solver.n;
+  cell.className='cell'+(g<0?' unpainted':'')+(fixed?' fixed':'')+(solved?' solution':'');cell.style.backgroundColor=g<0?'':editorColors()[g];cell.innerHTML=(g>=0?'<span class="letter">'+LETTERS[g]+'</span>':'')+(fixed||solved?Icon('cat','cat-glyph'):mark?Icon('cross','cross-glyph'):'');
+  cell.setAttribute('aria-label','第 '+(Math.floor(i/solver.n)+1)+' 行、第 '+(i%solver.n+1)+' 列，'+(g<0?'未塗色':'色塊 '+LETTERS[g])+(fixed?'，已知松鼠':mark?'，排除格':''));
+}
+function renderEditor(){
+  solver.k=colorCount();solver.color=Math.max(0,Math.min(solver.k-1,solver.color||0));$('solver-colors').replaceChildren(...Array.from({length:17-solver.n},(_,j)=>{const o=document.createElement('option');o.value=o.textContent=String(solver.n+j);return o;}));$('solver-colors').value=String(solver.k);$('solver-size').value=solver.n;$('editor-title').textContent='自訂 '+solver.n+' × '+solver.n;ensureBoard('solver-board',solver.n);for(let i=0;i<solver.n*solver.n;i++)renderEditorCell(i);
+  $('selected-color').textContent=LETTERS[solver.color];$('palette').replaceChildren();for(let i=0;i<solver.k;i++){const b=document.createElement('button');b.type='button';b.textContent=LETTERS[i];b.style.backgroundColor=editorColors()[i];b.className=i===solver.color?'selected':'';b.setAttribute('aria-pressed',String(i===solver.color));b.onclick=()=>{solverGesture.cancel();solver.color=i;solver.tool='paint';renderEditor();saveSolver();};$('palette').append(b);}
+  $('solver-tools').querySelectorAll('button').forEach(b=>{b.classList.toggle('selected',b.dataset.tool===solver.tool);b.setAttribute('aria-pressed',String(b.dataset.tool===solver.tool));});
+  $('solver-board').classList.toggle('mark-mode',solver.tool==='mark');$('painted-count').textContent=solver.regions.filter(x=>x>=0).length+' / '+solver.n*solver.n+' 格';$('region-count').textContent='使用 '+new Set(solver.regions.filter(x=>x>=0)).size+' / '+solver.k+' 色';$('condition-count').textContent=solver.fixed.length+' 隻松鼠 · '+solver.blocked.length+' 個叉';
+  $('solver-undo').disabled=!solverHistory.past.length;$('solver-redo').disabled=!solverHistory.future.length;$('clear-solver-marks').disabled=!solver.blocked.length;
+}
+function syncText(){$('grid-text').value=Array.from({length:solver.n},(_,r)=>solver.regions.slice(r*solver.n,(r+1)*solver.n).map(g=>g<0?'.':LETTERS[g]).join('')).join('\n');}
+function replaceSolver(p){solverGesture.cancel();solverHistory.change(()=>{solver={...p,k:Math.max(p.n,Math.min(16,p.k||Math.max(p.n,...p.regions.map(g=>g+1)))),color:0,tool:'paint'};});}
+function importImageBoard(p){if(!validEditor({...p,fixed:[],blocked:[]})||p.regions.some(g=>g<0)||new Set(p.regions).size!==p.n||!Array.isArray(p.colors)||p.colors.length!==p.n||p.colors.some(c=>!/^#[0-9a-f]{6}$/i.test(c)))throw Error('請先核對色塊。');replaceSolver({n:p.n,k:p.n,regions:[...p.regions],colors:[...p.colors],fixed:[],blocked:[]});notice('solver-notice','截圖色塊已匯入，可補上松鼠與叉號，確認後按「開始演算」。','success');}
+const EXAMPLE_9=[3,7,7,7,5,5,5,5,5,3,3,7,7,5,5,5,5,5,3,0,0,0,5,8,8,8,1,3,0,4,0,5,8,6,8,1,2,0,0,0,5,8,6,8,1,2,2,2,0,5,8,6,8,1,2,0,0,0,2,8,8,8,1,2,2,2,2,2,1,1,1,1,2,2,2,2,1,1,1,1,1];// 你最早提供的 9×9 範例題，與關卡無關
+function loadExample(){replaceSolver({n:9,regions:[...EXAMPLE_9],fixed:[],blocked:[]});notice('solver-notice','已載入你提供的 9×9 範例。');}
+function undoSolver(){solverGesture.cancel();solverHistory.undo();notice('solver-notice','已復原整筆操作。');}
+function redoSolver(){solverGesture.cancel();solverHistory.redo();notice('solver-notice','已重做整筆操作。');}
+function cancelSolver(){task++;if(worker){worker.terminate();worker=null;}if(offlineTimer!==null){clearTimeout(offlineTimer);offlineTimer=null;}$('solve-button').hidden=false;$('cancel-solve').hidden=true;}
+function clearResult(){cancelSolver();result=null;answerIndex=0;$('solver-result').hidden=true;}
+function runSolver(){
+  solverGesture.cancel();clearResult();renderEditor();try{CatEngine.validate(solver);}catch(error){notice('solver-notice',error.message,'error');return;}
+  const input={n:solver.n,regions:[...solver.regions],fixed:[...solver.fixed],blocked:[...solver.blocked]},job=task;
+  $('solve-button').hidden=true;$('cancel-solve').hidden=false;notice('solver-notice','正在搜尋符合全部條件的答案…');
+  const receive=data=>{if(job!==task)return;cancelSolver();if(!data.ok){notice('solver-notice',data.error,'error');return;}result=data.result;answerIndex=0;renderResult();renderEditor();};
+  const workerUrl=window.CAT_WORKER_URL||(location.protocol==='file:'?null:'solver-worker.js');
+  // 背景執行緒無法使用時（例如瀏覽器限制），改在主執行緒計算，不再直接報錯。
+  const runHere=()=>{offlineTimer=setTimeout(()=>{offlineTimer=null;try{receive({ok:true,result:CatEngine.solve(input,{limit:50,maxNodes:2000000,timeout:5000})});}catch(error){receive({ok:false,error:error.message});}},20);};
+  if(!workerUrl||typeof Worker==='undefined'){runHere();return;}
+  try{worker=new Worker(workerUrl);worker.onmessage=e=>receive(e.data);worker.onerror=e=>{e.preventDefault?.();if(job!==task)return;worker.terminate();worker=null;runHere();};worker.postMessage(input);}catch{worker=null;runHere();}
+}
+function renderResult(){
+  const count=result.solutions.length;$('solver-result').hidden=false;
+  const title=!count?(result.complete?'這組條件無解':'搜尋尚未完成'):count===1&&result.complete?'找到唯一解':result.complete?'找到 '+count+' 組解':'找到至少 '+count+' 組解';
+  $('result-title').textContent=title;$('result-summary').textContent=!count?'請檢查色塊、已知松鼠與排除標記。':(count===1&&result.complete?'已完成搜尋，只有這一組符合規則。':'可切換不同答案，或增加已知條件。')+(!result.complete?' 搜尋達到上限，尚未確認全部解。':'');notice('solver-notice',title,count?'success':'error');
+  $('solution-nav').hidden=count<2;$('solution-number').textContent=(answerIndex+1)+' / '+count;$('prev-solution').disabled=!answerIndex;$('next-solution').disabled=answerIndex>=count-1;
+  $('answer-coordinates').replaceChildren();$('logic-trace').replaceChildren();if(count){result.solutions[answerIndex].forEach((c,r)=>{const span=document.createElement('span');span.textContent='第 '+(r+1)+' 行 · 第 '+(c+1)+' 列';$('answer-coordinates').append(span);});if(answerIndex){const li=document.createElement('li');li.textContent='下列搜尋紀錄對應第一組答案。';$('logic-trace').append(li);}result.trace.forEach(s=>{const li=document.createElement('li');li.textContent='第 '+(s.row+1)+' 行有 '+s.candidates+' 個候選格；'+(s.candidates===1?'排除後採用':'搜尋與回溯後，此組採用')+'第 '+(s.col+1)+' 列。';$('logic-trace').append(li);});}
+  $('search-stats').textContent='檢查 '+result.nodes.toLocaleString()+' 個節點，用時 '+result.elapsed+' 毫秒。'+(result.complete?'已完成搜尋。':'已達搜尋限制。');
+}
+function encodeBoard(){return btoa(JSON.stringify({n:solver.n,k:solver.k,r:solver.regions,f:solver.fixed,b:solver.blocked,c:editorColors().slice(0,solver.k)}));}
+async function share(){if(location.protocol==='file:'){toast('目前是本機檔案，公開部署後才有其他人能開啟的連結。');return;}const url=new URL(location.href);url.search='';url.hash='';url.searchParams.set('mode',mode);if(mode==='play'){if(game.daily)url.searchParams.set('daily',game.daily);else{url.searchParams.set('size',game.n);url.searchParams.set('level',pack(game.n).findIndex(p=>p.id===game.id)+1);}}else url.hash='b='+encodeBoard();updateAddress(url);try{await navigator.clipboard.writeText(url.href);toast('已複製題目連結。');}catch{toast('已更新網址，請複製網址列分享。');}}
+function bindGestures(){
+  gameGesture=new BoardGesture($('game-board'),{
+    size:()=>game.n,enabled:()=>game&&game.lives>0&&!game.won,tool:()=>gameTool,straight:()=>$('straight-mark').checked,
+    eligible:(i,op)=>!game.cats.includes(i)&&(op==='erase'?game.marks.includes(i):op==='mark'&&(!gameAuto.has(i)||game.marks.includes(i))),
+    marked:i=>game.marks.includes(i),wouldChange:(i,op,paint)=>op==='erase'?game.marks.includes(i):game.marks.includes(i)!==paint,
+    begin:()=>{gameHistory.begin();strokeCells=[];clearHint();renderGame();},apply:(i,op,paint)=>{game.marks=game.marks.filter(x=>x!==i);if(op==='mark'&&paint)game.marks.push(i);strokeCells.push(i);renderGameCell(i);},
+    commit:()=>{lastMove={type:'mark',cells:[...strokeCells]};gameHistory.commit();notice('game-notice','已完成這一筆標記；按「復原」可整筆還原。');},rollback:()=>{lastMove=null;gameHistory.rollback();notice('game-notice','操作已取消，這一筆尚未保留。');},tap:gameTap,undo:undoGame,redo:redoGame
+  });
+  solverGesture=new BoardGesture($('solver-board'),{
+    size:()=>solver.n,enabled:()=>true,tool:()=>solver.tool,straight:()=>$('solver-straight').checked,
+    eligible:(i,op)=>op==='mark'||op==='erase'?!solver.fixed.includes(i):op==='paint'||op==='blank',marked:i=>solver.blocked.includes(i),
+    wouldChange:(i,op,paint)=>op==='mark'?solver.blocked.includes(i)!==paint:op==='erase'?solver.blocked.includes(i):op==='paint'?solver.regions[i]!==solver.color:solver.regions[i]>=0||solver.fixed.includes(i)||solver.blocked.includes(i),
+    begin:()=>{solverHistory.begin();clearResult();renderEditor();},
+    apply:(i,op,paint)=>{if(op==='mark'||op==='erase'){solver.blocked=solver.blocked.filter(x=>x!==i);if(op==='mark'&&paint)solver.blocked.push(i);}else if(op==='paint')solver.regions[i]=solver.color;else{solver.regions[i]=-1;solver.fixed=solver.fixed.filter(x=>x!==i);solver.blocked=solver.blocked.filter(x=>x!==i);}renderEditorCell(i);},
+    commit:()=>{solverHistory.commit();notice('solver-notice','已完成這一筆編輯；可整筆復原。');},rollback:()=>{solverHistory.rollback();notice('solver-notice','操作已取消，這一筆尚未保留。');},
+    tap:i=>{solverHistory.change(()=>{const has=solver.fixed.includes(i);solver.fixed=solver.fixed.filter(x=>x!==i);solver.blocked=solver.blocked.filter(x=>x!==i);if(!has)solver.fixed.push(i);});},undo:undoSolver,redo:redoSolver
+  });
+  for(const id of ['game-board','solver-board'])$(id).addEventListener('focusin',e=>{const cell=e.target.closest('[data-i]');if(cell)for(const b of $(id).children)b.tabIndex=b===cell?0:-1;});
+}
+function bind(){
+  document.querySelectorAll('[data-icon]').forEach(el=>el.innerHTML=Icon(el.dataset.icon));document.querySelectorAll('[data-icon-before]').forEach(el=>el.insertAdjacentHTML('afterbegin',Icon(el.dataset.iconBefore)));
+  bindGestures();imageImporter=new ImageImporter({onImport:importImageBoard,getSize:()=>solver.n,palette:PALETTE});
+  $('play-tab').onclick=()=>setMode('play');$('solver-tab').onclick=()=>setMode('solve');$('share').onclick=share;
+  $('size-picker').onclick=e=>{const b=e.target.closest('[data-size]');if(b){$('difficulty-filter').value='all';startGame(Number(b.dataset.size),0);setMode('play');}};$('level-select').onchange=()=>{startGame(game.n,Number($('level-select').value));setMode('play');};
+  $('game-tools').onclick=e=>{const b=e.target.closest('[data-tool]');if(b){gameGesture.cancel();gameTool=b.dataset.tool;renderGame();}};
+  $('game-undo').onclick=undoGame;$('game-redo').onclick=redoGame;$('game-hint').onclick=showGameHint;
+  $('hint-level').onchange=()=>{hintLevel=Math.max(1,Math.min(3,Number($('hint-level').value)||1));clearHint();renderGame();};
+  $('hint-more').onclick=()=>{hintLevel=Math.min(3,hintLevel+1);$('hint-level').value=hintLevel;showGameHint();};$('hint-alternative').onclick=()=>showGameHint(true);$('hint-close').onclick=()=>{clearHint();renderGame();};$('hint-apply').onclick=applyGameHint;
+  $('focus-toggle').onclick=()=>setFocus(!focused);
+  $('play-mode').onchange=()=>{if(game.daily)return;const practice=$('play-mode').value==='practice';startGame(game.n,pack(game.n).findIndex(p=>p.id===game.id),null,{practice});setMode('play');};
+  $('difficulty-filter').onchange=()=>{if(game.daily){renderLevelChoices();return;}const filter=$('difficulty-filter').value,choices=pack(game.n).filter(p=>filter==='all'||grade(p).id===filter);if(choices.length&&!choices.some(p=>p.id===game.id)){startGame(game.n,pack(game.n).indexOf(choices[0]));setMode('play');}else renderLevelChoices();};
+  $('daily-toggle').onclick=()=>{if(game.daily)leaveDaily();else startDaily();};
+  $('end-restart').onclick=restartGame;$('end-next').onclick=nextGame;$('end-review').onclick=()=>$('game-end-dialog').close();$('end-share').onclick=shareDailyResult;
+  $('clear-game-marks').onclick=()=>{gameGesture.cancel();if(game.lives&&!game.won&&game.marks.length){gameHistory.change(()=>game.marks=[]);notice('game-notice','已清除手動叉號；規則自動排除仍保留，可按復原還原。');}};
+  $('auto-mark').onchange=()=>{gameGesture.cancel();clearHint();game.auto=$('auto-mark').checked;renderGame();saveGame();};
+  $('straight-mark').onchange=()=>{gameGesture.cancel();savePreferences();};$('solver-straight').onchange=()=>{solverGesture.cancel();savePreferences();};
+  $('game-reset').onclick=restartGame;$('next-level').onclick=nextGame;
+  $('solver-size').onchange=()=>{const n=Number($('solver-size').value);replaceSolver({n,k:Math.max(n,solver.k||n),regions:Array(n*n).fill(-1),fixed:[],blocked:[]});};
+  $('solver-colors').onchange=()=>{const k=Number($('solver-colors').value);solverGesture.cancel();solverHistory.change(()=>{solver.k=k;solver.regions=solver.regions.map(g=>g>=k?-1:g);solver.color=Math.min(solver.color,k-1);});};
+  // 輸入方式：一次只顯示一種
+  const setMethod=m=>{document.querySelectorAll('#solver-method button').forEach(b=>{b.classList.toggle('selected',b.dataset.method===m);b.setAttribute('aria-pressed',String(b.dataset.method===m));});document.querySelectorAll('.method').forEach(el=>el.hidden=el.dataset.method!==m);if(m==='text')syncText();write('cat-district-method-v1',m);};
+  document.querySelectorAll('#solver-method button').forEach(b=>b.onclick=()=>setMethod(b.dataset.method));setMethod(['paint','image','text'].includes(read('cat-district-method-v1'))?read('cat-district-method-v1'):'paint');
+  document.querySelectorAll('#hint-seg button').forEach(b=>b.onclick=()=>{$('hint-level').value=b.dataset.level;$('hint-level').onchange();});
+  $('solver-tools').onclick=e=>{const b=e.target.closest('[data-tool]');if(b){solverGesture.cancel();solver.tool=b.dataset.tool;renderEditor();saveSolver();}};
+  $('solver-undo').onclick=undoSolver;$('solver-redo').onclick=redoSolver;
+  $('clear-solver-marks').onclick=()=>{solverGesture.cancel();if(solver.blocked.length)solverHistory.change(()=>solver.blocked=[]);notice('solver-notice','已清除排除格，色塊與已知松鼠保留。');};
+  $('solver-clear').onclick=()=>replaceSolver({n:solver.n,regions:Array(solver.n*solver.n).fill(-1),fixed:[],blocked:[]});
+  $('apply-text').onclick=()=>{const rows=$('grid-text').value.trim().toUpperCase().split(/\r?\n/).map(r=>r.replace(/\s/g,'')).filter(Boolean),n=rows.length;if(n<4||n>12||rows.some(r=>r.length!==n||[...r].some(c=>!LETTERS.includes(c)))){notice('solver-notice','請輸入 4–12 行方形棋盤，色塊使用 A–P。','error');return;}replaceSolver({n,regions:rows.join('').split('').map(c=>LETTERS.indexOf(c)),fixed:[],blocked:[]});};
+  $('solve-button').onclick=runSolver;$('cancel-solve').onclick=()=>{cancelSolver();notice('solver-notice','已停止演算。');};
+  $('prev-solution').onclick=()=>{if(answerIndex>0){answerIndex--;renderResult();renderEditor();}};$('next-solution').onclick=()=>{if(answerIndex+1<result.solutions.length){answerIndex++;renderResult();renderEditor();}};
+  window.addEventListener('pagehide',()=>{gameGesture.cancel();solverGesture.cancel();checkpoint();});setInterval(()=>{if(game)$('game-time').textContent=timeText(elapsed());},1000);
+}
+function init(){
+  bind();const pref=read('cat-district-input-v1');$('straight-mark').checked=pref?.straight===true;$('solver-straight').checked=pref?.solverStraight===true;
+  const params=new URLSearchParams(location.search),saved=read('cat-district-game-v2'),requested=Number(params.get('size')),n=[5,7,9].includes(requested)?requested:[5,7,9].includes(saved?.n)?saved.n:9,index=params.has('level')?Math.max(0,(Number(params.get('level'))||1)-1):Math.max(0,pack(n).findIndex(p=>p.id===saved?.id));
+  startGame(n,index,saved);if(params.has('daily'))startDaily(params.get('daily'));const editor=read('cat-district-editor-v1');if(validEditor(editor))solver={...editor,color:Math.max(0,editor.color||0),tool:['paint','cat','mark','blank'].includes(editor.tool)?editor.tool:editor.tool==='block'?'mark':'paint'};
+  try{const hash=new URLSearchParams(location.hash.slice(1));if(hash.has('b')){const p=JSON.parse(atob(hash.get('b'))),shared={n:p.n,k:p.k,regions:p.r,fixed:p.f||[],blocked:p.b||[],colors:p.c,color:0,tool:'paint'};if(validEditor(shared)){solver=shared;saveSolver();}else toast('分享題目格式不完整。');}}catch{toast('無法讀取分享題目。');}
+  renderEditor();syncText();setMode(params.get('mode'),false);if(mode==='play'&&(game.won||!game.lives))showEnd();
+}
+init();
+
+</script>
+</body></html>
